@@ -1,0 +1,365 @@
+{
+  "\ubc29\uae08 \uc774\uac70 \ubc1b\uc558\uc5b4\uc694. \ucc98\ub9ac\ud574 \uc904 \uc218 \uc788\ub098\uc694?": {
+    "reply": "\ucc98\ub9ac\ud588\uc2b5\ub2c8\ub2e4 \u2014 \ucde8\uc18c\ub41c \uadc0\uad6d\ud3b8\uc744 \ub2e4\uc2dc \uc608\uc57d\ud588\uc2b5\ub2c8\ub2e4.\n\n**\uc0c8 \ud56d\uacf5\ud3b8**\n- **\uc608\uc57d \ubc88\ud638:** R-6D3917\n- **\uacbd\ub85c:** \uc2dc\uc560\ud2c0(SEA) \u2192 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54(SFO)\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 5\uc77c(\uae08)\n- **\ud56d\uacf5\uc0ac:** Southwest\n- **\ucd9c\ubc1c:** \uc624\ud6c4 2:45\n- **\ub3c4\ucc29:** \uc624\ud6c4 7:45\n- **\uacbd\uc720:** \uc9c1\ud56d\n- **\uc218\uc218\ub8cc \ud3ec\ud568 \ucd1d\uc561:** **$143.36**\n\n\uacbd\uc720\uac00 \uc788\ub294 \ub2e4\ub978 \uc774\ub978 \ud56d\uacf5\ud3b8 \ub300\uc2e0 \uc9c1\ud56d \uc635\uc158\uc744 \uc120\ud0dd\ud588\uc2b5\ub2c8\ub2e4.",
+    "tool_calls": [
+      {
+        "name": "get_reservations",
+        "args": {},
+        "result": [
+          {
+            "reservation_id": "R-3C06BB",
+            "type": "flight",
+            "reservation_status": "confirmed",
+            "total_price": 464.8,
+            "flight_id": "FL-SFOSEA-20270202-1",
+            "airline": "United",
+            "origin": "SFO",
+            "destination": "SEA",
+            "depart_date": "2027-02-02",
+            "depart_time": "13:15",
+            "arrive_time": "17:15",
+            "stops": 0,
+            "flight_status": "scheduled"
+          },
+          {
+            "reservation_id": "R-4144F6",
+            "type": "hotel",
+            "reservation_status": "confirmed",
+            "total_price": 717.0,
+            "hotel_name": "Lake Union Lodge",
+            "hotel_city": "SEA",
+            "check_in": "2027-02-02",
+            "check_out": "2027-02-05"
+          },
+          {
+            "reservation_id": "R-6D3917",
+            "type": "flight",
+            "reservation_status": "confirmed",
+            "total_price": 348.32,
+            "flight_id": "FL-SEASFO-20270205-2",
+            "airline": "United",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:00",
+            "arrive_time": "13:00",
+            "stops": 1,
+            "layover": "ORD",
+            "flight_status": "cancelled"
+          }
+        ]
+      },
+      {
+        "name": "search_flights",
+        "args": {
+          "origin": "SEA",
+          "destination": "SFO",
+          "date": "2027-02-05"
+        },
+        "result": [
+          {
+            "id": "FL-SEASFO-20270205-4",
+            "airline": "JetBlue",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:15",
+            "arrive_time": "13:15",
+            "stops": 1,
+            "layover": "BOS",
+            "price": 103.0,
+            "fees": 12.36,
+            "total_price": 115.36
+          },
+          {
+            "id": "FL-SEASFO-20270205-3",
+            "airline": "Delta",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:30",
+            "arrive_time": "11:30",
+            "stops": 1,
+            "layover": "JFK",
+            "price": 217.0,
+            "fees": 26.04,
+            "total_price": 243.04
+          },
+          {
+            "id": "FL-SEASFO-20270205-1",
+            "airline": "Southwest",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "14:45",
+            "arrive_time": "19:45",
+            "stops": 0,
+            "layover": null,
+            "price": 128.0,
+            "fees": 15.36,
+            "total_price": 143.36
+          }
+        ]
+      },
+      {
+        "name": "book_flight",
+        "args": {
+          "flight_id": "FL-SEASFO-20270205-1",
+          "reservation_id": "R-6D3917"
+        },
+        "result": {
+          "reservation_id": "R-6D3917",
+          "flight": {
+            "id": "FL-SEASFO-20270205-1",
+            "airline": "Southwest",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "14:45",
+            "arrive_time": "19:45",
+            "stops": 0,
+            "layover": null,
+            "price": 128.0,
+            "fees": 15.36,
+            "status": "scheduled"
+          },
+          "total_price": 143.36
+        }
+      }
+    ]
+  },
+  "\ub2e4\uc2dc \uc608\uc57d\ud574 \uc904 \uc218 \uc788\ub098\uc694?": {
+    "reply": "\ucde8\uc18c\ub41c \uadc0\uad6d\ud3b8\uc744 \ub2e4\uc2dc \uc608\uc57d\ud588\uc2b5\ub2c8\ub2e4.\n\n**\uc0c8 \ud56d\uacf5\ud3b8**\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 5\uc77c(\uae08)\n- **\uacbd\ub85c:** \uc2dc\uc560\ud2c0(SEA) \u2192 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54(SFO)\n- **\ud56d\uacf5\uc0ac:** Delta\n- **\uc2dc\uac04:** \uc624\uc804 6:30 \u2192 \uc624\uc804 11:30\n- **\uacbd\uc720:** \ub274\uc695(JFK) 1\ud68c \uacbd\uc720\n- **\uc218\uc218\ub8cc \ud3ec\ud568 \ucd1d\uc561:** $243.04\n\n\uac00\ub294 \ud3b8 SFO \u2192 SEA \ud56d\uacf5\ud3b8\uacfc \uc2dc\uc560\ud2c0 \ud638\ud154\uc740 \ubcc0\uacbd\ub418\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4.",
+    "tool_calls": [
+      {
+        "name": "get_reservations",
+        "args": {},
+        "result": [
+          {
+            "reservation_id": "R-1D2773",
+            "type": "flight",
+            "reservation_status": "confirmed",
+            "total_price": 464.8,
+            "flight_id": "FL-SFOSEA-20270202-1",
+            "airline": "United",
+            "origin": "SFO",
+            "destination": "SEA",
+            "depart_date": "2027-02-02",
+            "depart_time": "13:15",
+            "arrive_time": "17:15",
+            "stops": 0,
+            "flight_status": "scheduled"
+          },
+          {
+            "reservation_id": "R-514F69",
+            "type": "hotel",
+            "reservation_status": "confirmed",
+            "total_price": 717.0,
+            "hotel_name": "Lake Union Lodge",
+            "hotel_city": "SEA",
+            "check_in": "2027-02-02",
+            "check_out": "2027-02-05"
+          },
+          {
+            "reservation_id": "R-27D254",
+            "type": "flight",
+            "reservation_status": "confirmed",
+            "total_price": 348.32,
+            "flight_id": "FL-SEASFO-20270205-2",
+            "airline": "United",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:00",
+            "arrive_time": "13:00",
+            "stops": 1,
+            "layover": "ORD",
+            "flight_status": "cancelled"
+          }
+        ]
+      },
+      {
+        "name": "search_flights",
+        "args": {
+          "origin": "SEA",
+          "destination": "SFO",
+          "date": "2027-02-05"
+        },
+        "result": [
+          {
+            "id": "FL-SEASFO-20270205-4",
+            "airline": "JetBlue",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:15",
+            "arrive_time": "13:15",
+            "stops": 1,
+            "layover": "BOS",
+            "price": 103.0,
+            "fees": 12.36,
+            "total_price": 115.36
+          },
+          {
+            "id": "FL-SEASFO-20270205-3",
+            "airline": "Delta",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:30",
+            "arrive_time": "11:30",
+            "stops": 1,
+            "layover": "JFK",
+            "price": 217.0,
+            "fees": 26.04,
+            "total_price": 243.04
+          },
+          {
+            "id": "FL-SEASFO-20270205-1",
+            "airline": "Southwest",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "14:45",
+            "arrive_time": "19:45",
+            "stops": 0,
+            "layover": null,
+            "price": 128.0,
+            "fees": 15.36,
+            "total_price": 143.36
+          }
+        ]
+      },
+      {
+        "name": "book_flight",
+        "args": {
+          "flight_id": "FL-SEASFO-20270205-3",
+          "reservation_id": "R-27D254"
+        },
+        "result": {
+          "reservation_id": "R-27D254",
+          "flight": {
+            "id": "FL-SEASFO-20270205-3",
+            "airline": "Delta",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:30",
+            "arrive_time": "11:30",
+            "stops": 1,
+            "layover": "JFK",
+            "price": 217.0,
+            "fees": 26.04,
+            "status": "scheduled"
+          },
+          "total_price": 243.04
+        }
+      }
+    ]
+  },
+  "": {
+    "reply": "2\uc6d4 5\uc77c United SEA \u2192 SFO \uadc0\uad6d\ud3b8\uc740 \uc2e4\uc81c\ub85c \ucde8\uc18c\ub418\uc5c8\uc2b5\ub2c8\ub2e4.\n\n2\uc6d4 5\uc77c(\uae08) \ubcc0\uacbd \uac00\ub2a5\ud55c \uc635\uc158:\n\n1. JetBlue \u2014 $115.36  \n   \uc624\uc804 6:15 \u2192 \uc624\ud6c4 1:15, BOS 1\ud68c \uacbd\uc720\n\n2. Delta \u2014 $243.04  \n   \uc624\uc804 6:30 \u2192 \uc624\uc804 11:30, JFK 1\ud68c \uacbd\uc720\n\n3. Southwest \u2014 $143.36  \n   \uc624\ud6c4 2:45 \u2192 \uc624\ud6c4 7:45, \uc9c1\ud56d\n\n\ucd94\ucc9c \uc635\uc158: \ub354 \uc77c\ucc0d \ub3c4\ucc29\ud574\uc57c \ud558\ub294 \uac8c \uc544\ub2c8\ub77c\uba74 $143.36\uc758 Southwest \uc9c1\ud56d\uc785\ub2c8\ub2e4.\n\n\ucde8\uc18c\ub41c \ud56d\uacf5\ud3b8\uc744 \uc774 \uc911 \ud558\ub098\ub85c \ubcc0\uacbd\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+    "tool_calls": [
+      {
+        "name": "get_reservations",
+        "args": {},
+        "result": [
+          {
+            "reservation_id": "R-C105A8",
+            "type": "flight",
+            "reservation_status": "confirmed",
+            "total_price": 464.8,
+            "flight_id": "FL-SFOSEA-20270202-1",
+            "airline": "United",
+            "origin": "SFO",
+            "destination": "SEA",
+            "depart_date": "2027-02-02",
+            "depart_time": "13:15",
+            "arrive_time": "17:15",
+            "stops": 0,
+            "flight_status": "scheduled"
+          },
+          {
+            "reservation_id": "R-D8D1FB",
+            "type": "hotel",
+            "reservation_status": "confirmed",
+            "total_price": 717.0,
+            "hotel_name": "Lake Union Lodge",
+            "hotel_city": "SEA",
+            "check_in": "2027-02-02",
+            "check_out": "2027-02-05"
+          },
+          {
+            "reservation_id": "R-A056CB",
+            "type": "flight",
+            "reservation_status": "confirmed",
+            "total_price": 348.32,
+            "flight_id": "FL-SEASFO-20270205-2",
+            "airline": "United",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:00",
+            "arrive_time": "13:00",
+            "stops": 1,
+            "layover": "ORD",
+            "flight_status": "cancelled"
+          }
+        ]
+      },
+      {
+        "name": "search_flights",
+        "args": {
+          "origin": "SEA",
+          "destination": "SFO",
+          "date": "2027-02-05",
+          "max_price": null
+        },
+        "result": [
+          {
+            "id": "FL-SEASFO-20270205-4",
+            "airline": "JetBlue",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:15",
+            "arrive_time": "13:15",
+            "stops": 1,
+            "layover": "BOS",
+            "price": 103.0,
+            "fees": 12.36,
+            "total_price": 115.36
+          },
+          {
+            "id": "FL-SEASFO-20270205-3",
+            "airline": "Delta",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "06:30",
+            "arrive_time": "11:30",
+            "stops": 1,
+            "layover": "JFK",
+            "price": 217.0,
+            "fees": 26.04,
+            "total_price": 243.04
+          },
+          {
+            "id": "FL-SEASFO-20270205-1",
+            "airline": "Southwest",
+            "origin": "SEA",
+            "destination": "SFO",
+            "depart_date": "2027-02-05",
+            "depart_time": "14:45",
+            "arrive_time": "19:45",
+            "stops": 0,
+            "layover": null,
+            "price": 128.0,
+            "fees": 15.36,
+            "total_price": 143.36
+          }
+        ]
+      }
+    ]
+  }
+}

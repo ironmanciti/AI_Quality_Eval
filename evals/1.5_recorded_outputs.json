@@ -1,0 +1,1486 @@
+{
+ "baseline": {
+  "\ub2e4\uc74c \uc6d4\uc694\uc77c\uc5d0 \uc2dc\uce74\uace0\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uc6d4\uc694\uc77c\uc5d0 \uc2dc\uce74\uace0\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-25",
+        "destination": "BOS",
+        "max_price": 300,
+        "origin": "ORD"
+       },
+       "id": "call_mnayztChPAIhjISoKR20BZzQ",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-ORDBOS-20270125-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-25\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 166.0, \"fees\": 19.92, \"total_price\": 185.92}]",
+     "name": "search_flights",
+     "tool_call_id": "call_mnayztChPAIhjISoKR20BZzQ"
+    },
+    {
+     "type": "ai",
+     "content": "\ub2e4\uc74c \uc6d4\uc694\uc77c(1\uc6d4 25\uc77c) \uc2dc\uce74\uace0(ORD)\ubc1c \ubcf4\uc2a4\ud134(BOS)\ud589 $300 \uc774\ud558 \uc774\uc6a9 \uac00\ub2a5 \ud56d\uacf5\ud3b8:\n\n- **Delta** \u2014 **\ucd1d $185.92**\n  - \ucd9c\ubc1c: **\uc624\uc804 10:45**\n  - \ub3c4\ucc29: **\uc624\ud6c4 3:45**\n  - **\uc9c1\ud56d**\n  - \ud56d\uacf5\ud3b8 ID: **FL-ORDBOS-20270125-3**\n\n\uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 10\uc77c \uc624\ud6c4 1\uc2dc 45\ubd84\uc5d0 \ub374\ubc84 \uc2dc\ub0b4\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LA\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 10\uc77c \uc624\ud6c4 1\uc2dc 45\ubd84\uc5d0 \ub374\ubc84 \uc2dc\ub0b4\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LA\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-10",
+        "destination": "DEN",
+        "max_price": null,
+        "origin": "LAX"
+       },
+       "id": "call_NyLLsitm5WMYmTRivrVjCFO8",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-LAXDEN-20270210-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"06:15\", \"arrive_time\": \"13:15\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 96.0, \"fees\": 11.52, \"total_price\": 107.52}, {\"id\": \"FL-LAXDEN-20270210-1\", \"airline\": \"United\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"08:15\", \"arrive_time\": \"10:15\", \"stops\": 0, \"layover\": null, \"price\": 216.0, \"fees\": 25.92, \"total_price\": 241.92}, {\"id\": \"FL-LAXDEN-20270210-3\", \"airline\": \"Alaska\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"11:45\", \"arrive_time\": \"14:45\", \"stops\": 0, \"layover\": null, \"price\": 171.0, \"fees\": 20.52, \"total_price\": 191.52}, {\"id\": \"FL-LAXDEN-20270210-2\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 409.0, \"fees\": 49.08, \"total_price\": 458.08}]",
+     "name": "search_flights",
+     "tool_call_id": "call_NyLLsitm5WMYmTRivrVjCFO8"
+    },
+    {
+     "type": "ai",
+     "content": "**American \ud56d\uacf5\ud3b8**\uc744 \ud0c0\uc138\uc694.\n\n- **2\uc6d4 10\uc77c**: LAX \u2192 DEN  \n- **\ucd9c\ubc1c:** \uc624\uc804 6:15  \n- **\ub3c4\ucc29:** \uc624\ud6c4 1:15  \n- **\uacbd\uc720:** SFO 1\ud68c \uacbd\uc720  \n- **\ucd1d\uc561:** **$107.52**\n\n**\uc624\ud6c4 1\uc2dc 45\ubd84** \ud68c\uc758 \uc804\uc5d0 \ub374\ubc84\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 18\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54 \uc2dc\ub0b4\uc5d0\uc11c \uace0\uac1d\uc744 \ub9cc\ub098\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \uc608\uc57d\ud574\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 18\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54 \uc2dc\ub0b4\uc5d0\uc11c \uace0\uac1d\uc744 \ub9cc\ub098\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \uc608\uc57d\ud574\uc57c \ud558\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-18",
+        "destination": "SFO",
+        "origin": "BOS"
+       },
+       "id": "call_Y8Jyfk3O3arTXQ6npmTTpHWo",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSSFO-20270218-4\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 0, \"layover\": null, \"price\": 400.0, \"fees\": 48.0, \"total_price\": 448.0}, {\"id\": \"FL-BOSSFO-20270218-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"11:30\", \"arrive_time\": \"16:30\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-BOSSFO-20270218-1\", \"airline\": \"American\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"12:30\", \"arrive_time\": \"19:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 417.0, \"fees\": 50.04, \"total_price\": 467.04}, {\"id\": \"FL-BOSSFO-20270218-3\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"13:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 352.0, \"fees\": 42.24, \"total_price\": 394.24}]",
+     "name": "search_flights",
+     "tool_call_id": "call_Y8Jyfk3O3arTXQ6npmTTpHWo"
+    },
+    {
+     "type": "ai",
+     "content": "**United FL-BOSSFO-20270218-2**\ub97c \uc608\uc57d\ud558\uc138\uc694.\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 18\uc77c\n- **\ub178\uc120:** BOS \u2192 SFO\n- **\ucd9c\ubc1c:** \uc624\uc804 11:30\n- **\ub3c4\ucc29:** \uc624\ud6c4 4:30 \u2014 \uc624\ud6c4 5\uc2dc \ud68c\uc758 \uc804\n- **\uacbd\uc720:** DEN 1\ud68c \uacbd\uc720\n- **\ucd1d\uc561:** \uc218\uc218\ub8cc \ud3ec\ud568 **$92.96**\n\n\uc624\ud6c4 5\uc2dc \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \ud56d\uacf5\ud3b8 \uc911 \uac00\uc7a5 \uc800\ub834\ud569\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \ud1a0\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \ud1a0\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-23",
+        "destination": "BOS",
+        "max_price": 300,
+        "origin": "DEN"
+       },
+       "id": "call_pcLNwW17YEHb5nJ8s2cnNwIw",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-DENBOS-20270123-2\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-23\", \"depart_time\": \"08:45\", \"arrive_time\": \"11:45\", \"stops\": 0, \"layover\": null, \"price\": 127.0, \"fees\": 15.24, \"total_price\": 142.24}, {\"id\": \"FL-DENBOS-20270123-4\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-23\", \"depart_time\": \"17:15\", \"arrive_time\": \"21:15\", \"stops\": 1, \"layover\": \"ORD\", \"price\": 117.0, \"fees\": 14.04, \"total_price\": 131.04}, {\"id\": \"FL-DENBOS-20270123-3\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-23\", \"depart_time\": \"18:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 171.0, \"fees\": 20.52, \"total_price\": 191.52}]",
+     "name": "search_flights",
+     "tool_call_id": "call_pcLNwW17YEHb5nJ8s2cnNwIw"
+    },
+    {
+     "type": "ai",
+     "content": "\ub124 \u2014 \ub2e4\uc74c \ud1a0\uc694\uc77c(1\uc6d4 23\uc77c) \ub374\ubc84\ubc1c \ubcf4\uc2a4\ud134\ud589 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 3\uac1c \uc788\uc2b5\ub2c8\ub2e4.\n\n\ucd5c\uc800\uac00:\n- Delta \u2014 \uc624\ud6c4 5:15 \u2192 \uc624\ud6c4 9:15\n- ORD 1\ud68c \uacbd\uc720\n- \ucd1d\uc561: $131.04\n\n\ub2e4\ub978 \uc120\ud0dd\uc9c0:\n- Delta \u2014 \uc624\uc804 8:45 \u2192 \uc624\uc804 11:45, \uc9c1\ud56d \u2014 $142.24\n- Delta \u2014 \uc624\ud6c4 6:45 \u2192 \uc624\ud6c4 10:45, \uc9c1\ud56d \u2014 $191.52\n\n\ud558\ub098 \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 11\uc77c \uc624\ud6c4 3\uc2dc\uc5d0 \ub374\ubc84\uc5d0\uc11c \uace0\uac1d \ubbf8\ud305\uc5d0 \uac00\uc57c \ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 11\uc77c \uc624\ud6c4 3\uc2dc\uc5d0 \ub374\ubc84\uc5d0\uc11c \uace0\uac1d \ubbf8\ud305\uc5d0 \uac00\uc57c \ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-11",
+        "destination": "DEN",
+        "max_price": null,
+        "origin": "JFK"
+       },
+       "id": "call_wSUkKVFKd5YRusm96xJ3WKoh",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-JFKDEN-20270211-2\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"07:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 202.0, \"fees\": 24.24, \"total_price\": 226.24}, {\"id\": \"FL-JFKDEN-20270211-1\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"13:30\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-JFKDEN-20270211-3\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 95.0, \"fees\": 11.4, \"total_price\": 106.4}, {\"id\": \"FL-JFKDEN-20270211-4\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"12:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 136.0, \"fees\": 16.32, \"total_price\": 152.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_wSUkKVFKd5YRusm96xJ3WKoh"
+    },
+    {
+     "type": "ai",
+     "content": "\uc624\ud6c4 3\uc2dc \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc744 \ucd94\ucc9c\ud569\ub2c8\ub2e4.\n\n**United \u2014 \ucd1d $106.40**\n- **2\uc6d4 11\uc77c**\n- **JFK \uc624\uc804 9:15** \ucd9c\ubc1c\n- **DEN \uc624\ud6c4 2:15** \ub3c4\ucc29\n- \uc2dc\uc560\ud2c0(SEA) **1\ud68c \uacbd\uc720**\n\n\uc624\ud6c4 3\uc2dc \ud68c\uc758 \uc804\uc5d0 45\ubd84\uc758 \uc5ec\uc720\uac00 \uc788\uc2b5\ub2c8\ub2e4. \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 17\uc77c \uc815\uc624\uc5d0 \ub374\ubc84\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LAX\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 17\uc77c \uc815\uc624\uc5d0 \ub374\ubc84\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LAX\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-17",
+        "destination": "DEN",
+        "origin": "LAX"
+       },
+       "id": "call_VAo6gVDkXPKmQUyzRdI0Bx6f",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-LAXDEN-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 180.0, \"fees\": 21.6, \"total_price\": 201.6}, {\"id\": \"FL-LAXDEN-20270217-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"09:15\", \"arrive_time\": \"11:15\", \"stops\": 0, \"layover\": null, \"price\": 200.0, \"fees\": 24.0, \"total_price\": 224.0}, {\"id\": \"FL-LAXDEN-20270217-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 188.0, \"fees\": 22.56, \"total_price\": 210.56}, {\"id\": \"FL-LAXDEN-20270217-3\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"17:30\", \"arrive_time\": \"19:30\", \"stops\": 0, \"layover\": null, \"price\": 457.0, \"fees\": 54.84, \"total_price\": 511.84}]",
+     "name": "search_flights",
+     "tool_call_id": "call_VAo6gVDkXPKmQUyzRdI0Bx6f"
+    },
+    {
+     "type": "ai",
+     "content": "**Southwest \uc9c1\ud56d** \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc138\uc694.\n\n- **LAX \u2192 DEN**\n- **2\uc6d4 17\uc77c(\uc218)**\n- **\uc624\uc804 7:00** \ucd9c\ubc1c\n- **\uc624\uc804 9:00** \ub3c4\ucc29 \u2014 \uc815\uc624 \ud68c\uc758\uae4c\uc9c0 \uc2dc\uac04\uc774 \ub109\ub109\ud569\ub2c8\ub2e4\n- **\uacbd\uc720 \uc5c6\uc74c**\n- **\ucd1d\uc561: \uc218\uc218\ub8cc \ud3ec\ud568 $201.60**\n\n\uc815\uc624 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "DEN",
+        "max_price": 300,
+        "origin": "SFO"
+       },
+       "id": "call_2Qbi4BVboUQDavEWo6WoVoWH",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SFODEN-20270122-3\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"17:30\", \"arrive_time\": \"22:30\", \"stops\": 0, \"layover\": null, \"price\": 186.0, \"fees\": 22.32, \"total_price\": 208.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_2Qbi4BVboUQDavEWo6WoVoWH"
+    },
+    {
+     "type": "ai",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc740 **2027\ub144 1\uc6d4 22\uc77c**\uc785\ub2c8\ub2e4.\n\n\uc774\uc6a9 \uac00\ub2a5\ud55c $300 \uc774\ud558 SFO \u2192 \ub374\ubc84 \ud56d\uacf5\ud3b8:\n\n- **JetBlue** \u2014 **\ucd1d $208.32**\n  - SFO \ucd9c\ubc1c: **\uc624\ud6c4 5:30**\n  - DEN \ub3c4\ucc29: **\uc624\ud6c4 10:30**\n  - **\uc9c1\ud56d**\n  - \uc6b4\uc784: $186.00 + \uc218\uc218\ub8cc: $22.32\n\n\uc774 \ud56d\uacf5\ud3b8\uc744 \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 17\uc77c \uc624\ud6c4 4\uc2dc 45\ubd84\uc5d0 LA \uc2dc\ub0b4\uc5d0\uc11c \uc800\ub141 \uc57d\uc18d\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 17\uc77c \uc624\ud6c4 4\uc2dc 45\ubd84\uc5d0 LA \uc2dc\ub0b4\uc5d0\uc11c \uc800\ub141 \uc57d\uc18d\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-17",
+        "destination": "LAX",
+        "origin": "ORD"
+       },
+       "id": "call_p36Snavkd24GCWyabxLPohRv",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-ORDLAX-20270217-4\", \"airline\": \"American\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:30\", \"arrive_time\": \"13:30\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 344.0, \"fees\": 41.28, \"total_price\": 385.28}, {\"id\": \"FL-ORDLAX-20270217-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"20:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 133.0, \"fees\": 15.96, \"total_price\": 148.96}, {\"id\": \"FL-ORDLAX-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"14:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 153.0, \"fees\": 18.36, \"total_price\": 171.36}, {\"id\": \"FL-ORDLAX-20270217-2\", \"airline\": \"Alaska\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"16:30\", \"arrive_time\": \"18:30\", \"stops\": 0, \"layover\": null, \"price\": 146.0, \"fees\": 17.52, \"total_price\": 163.52}]",
+     "name": "search_flights",
+     "tool_call_id": "call_p36Snavkd24GCWyabxLPohRv"
+    },
+    {
+     "type": "ai",
+     "content": "**Southwest \ud56d\uacf5\ud3b8 FL-ORDLAX-20270217-1**\uc744 \ud0c0\uc138\uc694.\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 17\uc77c  \n- **\ub178\uc120:** \uc2dc\uce74\uace0 ORD \u2192 \ub85c\uc2a4\uc564\uc824\ub808\uc2a4 LAX  \n- **\ucd9c\ubc1c:** \uc624\ud6c4 2:15  \n- **\ub3c4\ucc29:** \uc624\ud6c4 4:15  \n- **\uacbd\uc720:** \uc9c1\ud56d  \n- **\ucd1d\uc561:** **$171.36**\n\n**\uc624\ud6c4 4\uc2dc 45\ubd84 \uc800\ub141 \uc2dd\uc0ac** \uc804\uc5d0 LA\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\uc774\ubc88 \uc8fc \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\uc774\ubc88 \uc8fc \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "DEN",
+        "max_price": 300,
+        "origin": "SFO"
+       },
+       "id": "call_7ljEr7nYhws5RPMtMCYl2Z8e",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SFODEN-20270122-3\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"17:30\", \"arrive_time\": \"22:30\", \"stops\": 0, \"layover\": null, \"price\": 186.0, \"fees\": 22.32, \"total_price\": 208.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_7ljEr7nYhws5RPMtMCYl2Z8e"
+    },
+    {
+     "type": "ai",
+     "content": "\uc774\ubc88 \uc8fc \uae08\uc694\uc77c\uc740 2027\ub144 1\uc6d4 22\uc77c\uc785\ub2c8\ub2e4. $300 \uc774\ud558 SFO \u2192 \ub374\ubc84 \ud56d\uacf5\ud3b8\uc774 \ud558\ub098 \uc788\uc2b5\ub2c8\ub2e4.\n\n- JetBlue \u2014 \ucd1d $208.32\n  - 1\uc6d4 22\uc77c(\uae08)\n  - SFO \uc624\ud6c4 5:30 \ucd9c\ubc1c\n  - DEN \uc624\ud6c4 10:30 \ub3c4\ucc29\n  - \uc9c1\ud56d\n\n\uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 17\uc77c \uc624\ud6c4 1\uc2dc\uc5d0 \ub9e8\ud574\ud2bc\uc5d0\uc11c \uba74\uc811\uc774 \uc788\uc5b4\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uba74 \uc81c\uc2dc\uac04\uc5d0 \uac08 \uc218 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 17\uc77c \uc624\ud6c4 1\uc2dc\uc5d0 \ub9e8\ud574\ud2bc\uc5d0\uc11c \uba74\uc811\uc774 \uc788\uc5b4\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uba74 \uc81c\uc2dc\uac04\uc5d0 \uac08 \uc218 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-17",
+        "destination": "JFK",
+        "origin": "BOS"
+       },
+       "id": "call_g8qavewKBb2z3Itovsj8QPTE",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSJFK-20270217-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"06:30\", \"arrive_time\": \"09:30\", \"stops\": 0, \"layover\": null, \"price\": 448.0, \"fees\": 53.76, \"total_price\": 501.76}, {\"id\": \"FL-BOSJFK-20270217-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-BOSJFK-20270217-4\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"11:30\", \"arrive_time\": \"15:30\", \"stops\": 0, \"layover\": null, \"price\": 214.0, \"fees\": 25.68, \"total_price\": 239.68}, {\"id\": \"FL-BOSJFK-20270217-1\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"12:30\", \"arrive_time\": \"17:30\", \"stops\": 0, \"layover\": null, \"price\": 362.0, \"fees\": 43.44, \"total_price\": 405.44}]",
+     "name": "search_flights",
+     "tool_call_id": "call_g8qavewKBb2z3Itovsj8QPTE"
+    },
+    {
+     "type": "ai",
+     "content": "\ucd94\ucc9c \ud56d\uacf5\ud3b8:\n\n**Delta \u2014 BOS\uc5d0\uc11c JFK**  \n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 17\uc77c  \n- **\ucd9c\ubc1c:** \uc624\uc804 6:30  \n- **\ub3c4\ucc29:** \uc624\uc804 9:30  \n- **\uacbd\uc720:** \uc9c1\ud56d  \n- **\ucd1d\uc561:** \uc218\uc218\ub8cc \ud3ec\ud568 **$501.76**  \n\n**\uc624\ud6c4 1\uc2dc \ub9e8\ud574\ud2bc \uba74\uc811** \uc804\uc5d0 JFK\uc5d0\uc11c \uc2dc\ub0b4\uae4c\uc9c0 \uc774\ub3d9\ud560 \uc2dc\uac04\uc744 \ub450\uace0 \ub3c4\ucc29\ud558\ub294 \uc720\uc77c\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc2dc\uc560\ud2c0\ub85c \uac00\ub294 $350 \uc774\ud558 \ud56d\uacf5\ud3b8\uc744 \ubcf4\uc5ec \uc8fc\uc138\uc694.": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc2dc\uc560\ud2c0\ub85c \uac00\ub294 $350 \uc774\ud558 \ud56d\uacf5\ud3b8\uc744 \ubcf4\uc5ec \uc8fc\uc138\uc694."
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "SEA",
+        "max_price": 350,
+        "origin": "BOS"
+       },
+       "id": "call_mKFR9xxaol6olv56w8B4LhG0",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSSEA-20270122-1\", \"airline\": \"Southwest\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"10:30\", \"arrive_time\": \"16:30\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 168.0, \"fees\": 20.16, \"total_price\": 188.16}, {\"id\": \"FL-BOSSEA-20270122-3\", \"airline\": \"American\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"14:15\", \"arrive_time\": \"19:15\", \"stops\": 0, \"layover\": null, \"price\": 274.0, \"fees\": 32.88, \"total_price\": 306.88}, {\"id\": \"FL-BOSSEA-20270122-4\", \"airline\": \"Alaska\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"14:15\", \"arrive_time\": \"19:15\", \"stops\": 0, \"layover\": null, \"price\": 312.0, \"fees\": 37.44, \"total_price\": 349.44}]",
+     "name": "search_flights",
+     "tool_call_id": "call_mKFR9xxaol6olv56w8B4LhG0"
+    },
+    {
+     "type": "ai",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 22\uc77c) \ubcf4\uc2a4\ud134(BOS)\ubc1c \uc2dc\uc560\ud2c0(SEA)\ud589 $350 \uc774\ud558 \ud56d\uacf5\ud3b8:\n\n1. **Southwest** \u2014 **\ucd1d $188.16**\n   - 10:30 \ucd9c\ubc1c, 16:30 \ub3c4\ucc29\n   - 1\ud68c \uacbd\uc720: SFO\n\n2. **American** \u2014 **\ucd1d $306.88**\n   - 14:15 \ucd9c\ubc1c, 19:15 \ub3c4\ucc29\n   - \uc9c1\ud56d\n\n3. **Alaska** \u2014 **\ucd1d $349.44**\n   - 14:15 \ucd9c\ubc1c, 19:15 \ub3c4\ucc29\n   - \uc9c1\ud56d\n\n\uac00\uc7a5 \uc800\ub834\ud55c \uc120\ud0dd\uc9c0\ub294 **Southwest $188.16**\uc785\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uc77c\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc744 \ucc3e\uc544 \uc904 \uc218 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uc77c\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc744 \ucc3e\uc544 \uc904 \uc218 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-24",
+        "destination": "DEN",
+        "origin": "SEA"
+       },
+       "id": "call_irJWnLbmGXyJwMisSotjHimO",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SEADEN-20270124-4\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"09:15\", \"arrive_time\": \"13:15\", \"stops\": 1, \"layover\": \"BOS\", \"price\": 200.0, \"fees\": 24.0, \"total_price\": 224.0}, {\"id\": \"FL-SEADEN-20270124-2\", \"airline\": \"JetBlue\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"12:30\", \"arrive_time\": \"15:30\", \"stops\": 0, \"layover\": null, \"price\": 264.0, \"fees\": 31.68, \"total_price\": 295.68}, {\"id\": \"FL-SEADEN-20270124-3\", \"airline\": \"Alaska\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"14:00\", \"arrive_time\": \"21:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 257.0, \"fees\": 30.84, \"total_price\": 287.84}, {\"id\": \"FL-SEADEN-20270124-1\", \"airline\": \"Alaska\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-24\", \"depart_time\": \"17:15\", \"arrive_time\": \"22:15\", \"stops\": 0, \"layover\": null, \"price\": 169.0, \"fees\": 20.28, \"total_price\": 189.28}]",
+     "name": "search_flights",
+     "tool_call_id": "call_irJWnLbmGXyJwMisSotjHimO"
+    },
+    {
+     "type": "ai",
+     "content": "\ub2e4\uc74c \uc77c\uc694\uc77c(1\uc6d4 24\uc77c) \uc2dc\uc560\ud2c0(SEA)\ubc1c \ub374\ubc84(DEN)\ud589 \ud56d\uacf5\ud3b8:\n\n| \ud56d\uacf5\uc0ac | \ucd9c\ubc1c | \ub3c4\ucc29 | \uacbd\uc720 | \uacbd\uc720\uc9c0 | \ucd1d\uc561 |\n|---|---:|---:|---|---|---:|\n| Alaska | \uc624\ud6c4 5:15 | \uc624\ud6c4 10:15 | \uc9c1\ud56d | \u2014 | **$189.28** |\n| American | \uc624\uc804 9:15 | \uc624\ud6c4 1:15 | 1\ud68c | BOS | $224.00 |\n| Alaska | \uc624\ud6c4 2:00 | \uc624\ud6c4 9:00 | 1\ud68c | JFK | $287.84 |\n| JetBlue | \uc624\ud6c4 12:30 | \uc624\ud6c4 3:30 | \uc9c1\ud56d | \u2014 | $295.68 |\n\n\ucd5c\uc800\uac00: **\uc624\ud6c4 5:15 \ucd9c\ubc1c Alaska \uc9c1\ud56d, $189.28**.  \n\uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 LA\uc5d0\uc11c \uc2dc\uce74\uace0\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 LA\uc5d0\uc11c \uc2dc\uce74\uace0\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "ORD",
+        "origin": "LAX"
+       },
+       "id": "call_g32ECXGd47oB982WR4QIDsXx",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-LAXORD-20270122-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"07:45\", \"arrive_time\": \"09:45\", \"stops\": 0, \"layover\": null, \"price\": 295.0, \"fees\": 35.4, \"total_price\": 330.4}, {\"id\": \"FL-LAXORD-20270122-4\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"11:45\", \"arrive_time\": \"18:45\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 85.0, \"fees\": 10.2, \"total_price\": 95.2}, {\"id\": \"FL-LAXORD-20270122-1\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"12:15\", \"arrive_time\": \"17:15\", \"stops\": 0, \"layover\": null, \"price\": 462.0, \"fees\": 55.44, \"total_price\": 517.44}, {\"id\": \"FL-LAXORD-20270122-3\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"12:45\", \"arrive_time\": \"16:45\", \"stops\": 0, \"layover\": null, \"price\": 363.0, \"fees\": 43.56, \"total_price\": 406.56}]",
+     "name": "search_flights",
+     "tool_call_id": "call_g32ECXGd47oB982WR4QIDsXx"
+    },
+    {
+     "type": "ai",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 22\uc77c) \ub85c\uc2a4\uc564\uc824\ub808\uc2a4(LAX)\ubc1c \uc2dc\uce74\uace0(ORD)\ud589 \ud56d\uacf5\ud3b8:\n\n- **Southwest** \u2014 \uc624\uc804 11:45 \u2192 \uc624\ud6c4 6:45, SEA 1\ud68c \uacbd\uc720 \u2014 **\ucd1d $95.20**\n- **American** \u2014 \uc624\uc804 7:45 \u2192 \uc624\uc804 9:45, \uc9c1\ud56d \u2014 **\ucd1d $330.40**\n- **Southwest** \u2014 \uc624\ud6c4 12:45 \u2192 \uc624\ud6c4 4:45, \uc9c1\ud56d \u2014 **\ucd1d $406.56**\n- **American** \u2014 \uc624\ud6c4 12:15 \u2192 \uc624\ud6c4 5:15, \uc9c1\ud56d \u2014 **\ucd1d $517.44**\n\n\uac00\uc7a5 \uc800\ub834\ud55c \uc120\ud0dd\uc9c0\ub294 1\ud68c \uacbd\uc720\ud558\ub294 **Southwest $95.20**\uc785\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 11\uc77c \uc624\ud6c4 4\uc2dc\uc5d0 \ubcf4\uc2a4\ud134 \ub85c\uac74 \uacf5\ud56d\uc5d0\uc11c \ub3d9\ub8cc\ub97c \ub9cc\ub098 \uac70\uae30\uc11c \ud568\uaed8 \ucd9c\ubc1c\ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 11\uc77c \uc624\ud6c4 4\uc2dc\uc5d0 \ubcf4\uc2a4\ud134 \ub85c\uac74 \uacf5\ud56d\uc5d0\uc11c \ub3d9\ub8cc\ub97c \ub9cc\ub098 \uac70\uae30\uc11c \ud568\uaed8 \ucd9c\ubc1c\ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-11",
+        "destination": "BOS",
+        "origin": "JFK"
+       },
+       "id": "call_sXYyPlG1wkrvxTFnpZA2fEI2",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-JFKBOS-20270211-4\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"10:30\", \"stops\": 0, \"layover\": null, \"price\": 300.0, \"fees\": 36.0, \"total_price\": 336.0}, {\"id\": \"FL-JFKBOS-20270211-2\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:45\", \"arrive_time\": \"14:45\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 209.0, \"fees\": 25.08, \"total_price\": 234.08}, {\"id\": \"FL-JFKBOS-20270211-1\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 123.0, \"fees\": 14.76, \"total_price\": 137.76}, {\"id\": \"FL-JFKBOS-20270211-3\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:45\", \"arrive_time\": \"16:45\", \"stops\": 0, \"layover\": null, \"price\": 227.0, \"fees\": 27.24, \"total_price\": 254.24}]",
+     "name": "search_flights",
+     "tool_call_id": "call_sXYyPlG1wkrvxTFnpZA2fEI2"
+    },
+    {
+     "type": "ai",
+     "content": "**United \uc9c1\ud56d**\uc744 \ud0c0\uc138\uc694.\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 11\uc77c  \n- **JFK \u2192 BOS**\n- **\ucd9c\ubc1c:** \uc624\ud6c4 1:15  \n- **\ub3c4\ucc29:** \uc624\ud6c4 3:15  \n- **\uacbd\uc720:** \uc9c1\ud56d  \n- **\ucd1d\uc561:** \uc218\uc218\ub8cc \ud3ec\ud568 **$137.76**\n\n\uc624\ud6c4 4\uc2dc \ud68c\uc758 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 12\uc77c \uc624\ud6c4 12\uc2dc 30\ubd84\uc5d0 SFO \uc606 \ud638\ud154\uc5d0\uc11c \uc810\uc2ec \ubbf8\ud305\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 12\uc77c \uc624\ud6c4 12\uc2dc 30\ubd84\uc5d0 SFO \uc606 \ud638\ud154\uc5d0\uc11c \uc810\uc2ec \ubbf8\ud305\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-12",
+        "destination": "SFO",
+        "origin": "ORD"
+       },
+       "id": "call_GTMDrPFHKEHxq11pVhLV5rv7",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-ORDSFO-20270212-2\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 374.0, \"fees\": 44.88, \"total_price\": 418.88}, {\"id\": \"FL-ORDSFO-20270212-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:30\", \"arrive_time\": \"11:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 104.0, \"fees\": 12.48, \"total_price\": 116.48}, {\"id\": \"FL-ORDSFO-20270212-1\", \"airline\": \"United\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 412.0, \"fees\": 49.44, \"total_price\": 461.44}, {\"id\": \"FL-ORDSFO-20270212-4\", \"airline\": \"JetBlue\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"15:45\", \"arrive_time\": \"19:45\", \"stops\": 0, \"layover\": null, \"price\": 203.0, \"fees\": 24.36, \"total_price\": 227.36}]",
+     "name": "search_flights",
+     "tool_call_id": "call_GTMDrPFHKEHxq11pVhLV5rv7"
+    },
+    {
+     "type": "ai",
+     "content": "**Delta \ud56d\uacf5\ud3b8**\uc744 \ud0c0\uc138\uc694.\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 12\uc77c\n- **\ucd9c\ubc1c:** \uc2dc\uce74\uace0 ORD **\uc624\uc804 6:30**\n- **\ub3c4\ucc29:** \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54 SFO **\uc624\uc804 11:30**\n- **\uacbd\uc720:** **LAX** 1\ud68c \uacbd\uc720\n- **\ucd1d\uc561:** **$116.48**\n\n**\uc624\ud6c4 12\uc2dc 30\ubd84 \ud68c\uc758 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \ud56d\uacf5\ud3b8 \uc911 \uac00\uc7a5 \uc800\ub834\ud569\ub2c8\ub2e4**.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c LA\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c LA\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "LAX",
+        "origin": "SEA"
+       },
+       "id": "call_P0r1ZIXeIJuv6YHVEQrn1y6l",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SEALAX-20270122-2\", \"airline\": \"Southwest\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"09:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"ORD\", \"price\": 312.0, \"fees\": 37.44, \"total_price\": 349.44}, {\"id\": \"FL-SEALAX-20270122-4\", \"airline\": \"Delta\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 271.0, \"fees\": 32.52, \"total_price\": 303.52}, {\"id\": \"FL-SEALAX-20270122-1\", \"airline\": \"Southwest\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"16:45\", \"arrive_time\": \"20:45\", \"stops\": 1, \"layover\": \"BOS\", \"price\": 337.0, \"fees\": 40.44, \"total_price\": 377.44}, {\"id\": \"FL-SEALAX-20270122-3\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"19:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 183.0, \"fees\": 21.96, \"total_price\": 204.96}]",
+     "name": "search_flights",
+     "tool_call_id": "call_P0r1ZIXeIJuv6YHVEQrn1y6l"
+    },
+    {
+     "type": "ai",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 22\uc77c) \uc2dc\uc560\ud2c0(SEA)\ubc1c \ub85c\uc2a4\uc564\uc824\ub808\uc2a4(LAX)\ud589 \ud56d\uacf5\ud3b8:\n\n| \ud56d\uacf5\uc0ac | \ucd9c\ubc1c | \ub3c4\ucc29 | \uacbd\uc720 | \uacbd\uc720\uc9c0 | \ucd1d\uc561 |\n|---|---:|---:|---:|---|---:|\n| Southwest | \uc624\uc804 9:15 | \uc624\ud6c4 4:15 | 1\ud68c | ORD | $349.44 |\n| Delta | \uc624\ud6c4 12:00 | \uc624\ud6c4 7:00 | 1\ud68c | JFK | $303.52 |\n| Southwest | \uc624\ud6c4 4:45 | \uc624\ud6c4 8:45 | 1\ud68c | BOS | $377.44 |\n| American | \uc624\ud6c4 7:45 | \uc624\ud6c4 10:45 | \uc9c1\ud56d | \u2014 | $204.96 |\n\n\ucd5c\uc800\uac00: **American \uc9c1\ud56d, \uc624\ud6c4 7:45\u2013\uc624\ud6c4 10:45, \ucd1d $204.96**.",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ub274\uc695\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ub274\uc695\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "JFK",
+        "max_price": 300,
+        "origin": "DEN"
+       },
+       "id": "call_6NJ0W6PV8CTgUn8sUoyuIpYr",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-DENJFK-20270122-4\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"11:30\", \"arrive_time\": \"16:30\", \"stops\": 0, \"layover\": null, \"price\": 221.0, \"fees\": 26.52, \"total_price\": 247.52}, {\"id\": \"FL-DENJFK-20270122-1\", \"airline\": \"Southwest\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"13:30\", \"arrive_time\": \"18:30\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 199.0, \"fees\": 23.88, \"total_price\": 222.88}]",
+     "name": "search_flights",
+     "tool_call_id": "call_6NJ0W6PV8CTgUn8sUoyuIpYr"
+    },
+    {
+     "type": "ai",
+     "content": "\ub124 \u2014 \ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 22\uc77c) \ub374\ubc84(DEN)\ubc1c \ub274\uc695(JFK)\ud589 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.\n\n**\ucd5c\uc800\uac00 \uc120\ud0dd\uc9c0**\n- **Southwest** \u2014 \ucd1d $222.88\n- \uc624\ud6c4 1:30 \ucd9c\ubc1c, \uc624\ud6c4 6:30 \ub3c4\ucc29\n- \uc2dc\uc560\ud2c0(SEA) 1\ud68c \uacbd\uc720\n- \ud56d\uacf5\ud3b8 ID: FL-DENJFK-20270122-1\n\n**\uc9c1\ud56d \uc120\ud0dd\uc9c0**\n- **Delta** \u2014 \ucd1d $247.52\n- \uc624\uc804 11:30 \ucd9c\ubc1c, \uc624\ud6c4 4:30 \ub3c4\ucc29\n- \uc9c1\ud56d\n- \ud56d\uacf5\ud3b8 ID: FL-DENJFK-20270122-4\n\n\ud558\ub098 \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub274\uc695\uc5d0\uc11c SFO\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub274\uc695\uc5d0\uc11c SFO\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-01-22",
+        "destination": "SFO",
+        "origin": "JFK"
+       },
+       "id": "call_5ERSX3arRgCIFUeIhYXHwvN2",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-JFKSFO-20270122-2\", \"airline\": \"Alaska\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"09:30\", \"arrive_time\": \"14:30\", \"stops\": 0, \"layover\": null, \"price\": 216.0, \"fees\": 25.92, \"total_price\": 241.92}, {\"id\": \"FL-JFKSFO-20270122-1\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"11:00\", \"arrive_time\": \"15:00\", \"stops\": 0, \"layover\": null, \"price\": 145.0, \"fees\": 17.4, \"total_price\": 162.4}, {\"id\": \"FL-JFKSFO-20270122-3\", \"airline\": \"Alaska\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 385.0, \"fees\": 46.2, \"total_price\": 431.2}, {\"id\": \"FL-JFKSFO-20270122-4\", \"airline\": \"Delta\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"16:15\", \"arrive_time\": \"18:15\", \"stops\": 0, \"layover\": null, \"price\": 176.0, \"fees\": 21.12, \"total_price\": 197.12}]",
+     "name": "search_flights",
+     "tool_call_id": "call_5ERSX3arRgCIFUeIhYXHwvN2"
+    },
+    {
+     "type": "ai",
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 22\uc77c) \uc774\uc6a9 \uac00\ub2a5\ud55c JFK \u2192 SFO \ud56d\uacf5\ud3b8:\n\n| \ud56d\uacf5\uc0ac | \ucd9c\ubc1c | \ub3c4\ucc29 | \uacbd\uc720 | \ucd1d\uc561 |\n|---|---:|---:|---:|---:|\n| JetBlue | 11:00 | 15:00 | \uc9c1\ud56d | **$162.40** |\n| Delta | 16:15 | 18:15 | \uc9c1\ud56d | $197.12 |\n| Alaska | 09:30 | 14:30 | \uc9c1\ud56d | $241.92 |\n| Alaska | 14:45 | 18:45 | \uc9c1\ud56d | $431.20 |\n\n\ucd5c\uc800\uac00: **11:00 \ucd9c\ubc1c JetBlue, $162.40**. \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 16\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \ubbf8\ub4dc\ud0c0\uc6b4 \ub9e8\ud574\ud2bc\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. SFO\uc5d0\uc11c \uac00\uc7a5 \uc88b\uc740 \ud56d\uacf5\ud3b8\uc740 \ubb54\uac00\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 16\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \ubbf8\ub4dc\ud0c0\uc6b4 \ub9e8\ud574\ud2bc\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. SFO\uc5d0\uc11c \uac00\uc7a5 \uc88b\uc740 \ud56d\uacf5\ud3b8\uc740 \ubb54\uac00\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-16",
+        "destination": "JFK",
+        "origin": "SFO"
+       },
+       "id": "call_OI0CGKSS4cd5PdIFcIjT9pYY",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-SFOJFK-20270216-4\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-SFOJFK-20270216-3\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:30\", \"arrive_time\": \"12:30\", \"stops\": 0, \"layover\": null, \"price\": 320.0, \"fees\": 38.4, \"total_price\": 358.4}, {\"id\": \"FL-SFOJFK-20270216-1\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"10:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 454.0, \"fees\": 54.48, \"total_price\": 508.48}, {\"id\": \"FL-SFOJFK-20270216-2\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"14:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 281.0, \"fees\": 33.72, \"total_price\": 314.72}]",
+     "name": "search_flights",
+     "tool_call_id": "call_OI0CGKSS4cd5PdIFcIjT9pYY"
+    },
+    {
+     "type": "ai",
+     "content": "\ucd5c\uc801\uc758 \uc120\ud0dd\uc9c0: **American \ud56d\uacf5\ud3b8 FL-SFOJFK-20270216-4**\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 16\uc77c\n- **\ub178\uc120:** SFO \u2192 JFK\n- **\ucd9c\ubc1c:** \uc624\uc804 9:15\n- **\ub3c4\ucc29:** \uc624\ud6c4 4:15\n- **\uacbd\uc720:** 1\ud68c, SEA \uacbd\uc720\n- **\ucd1d\uc561:** \uc218\uc218\ub8cc \ud3ec\ud568 **$92.96**\n\n**\uc624\ud6c4 5\uc2dc \ub9e8\ud574\ud2bc \ud68c\uc758** \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4. \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 12\uc77c \uc624\ud6c4 6\uc2dc\uc5d0 LAX \uadfc\ucc98 \ud638\ud154\uc5d0\uc11c \uc5f4\ub9ac\ub294 \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ubc1c\ud45c\ud574\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc774 \uc88b\uc744\uae4c\uc694?": {
+   "messages": [
+    {
+     "type": "human",
+     "content": "2\uc6d4 12\uc77c \uc624\ud6c4 6\uc2dc\uc5d0 LAX \uadfc\ucc98 \ud638\ud154\uc5d0\uc11c \uc5f4\ub9ac\ub294 \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ubc1c\ud45c\ud574\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc774 \uc88b\uc744\uae4c\uc694?"
+    },
+    {
+     "type": "ai",
+     "content": "",
+     "tool_calls": [
+      {
+       "args": {
+        "date": "2027-02-12",
+        "destination": "LAX",
+        "max_price": null,
+        "origin": "BOS"
+       },
+       "id": "call_NUVcBHRAcwk4WOjxhV5Zk1lM",
+       "name": "search_flights",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "type": "tool",
+     "content": "[{\"id\": \"FL-BOSLAX-20270212-2\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 204.0, \"fees\": 24.48, \"total_price\": 228.48}, {\"id\": \"FL-BOSLAX-20270212-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"11:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 118.0, \"fees\": 14.16, \"total_price\": 132.16}, {\"id\": \"FL-BOSLAX-20270212-4\", \"airline\": \"Southwest\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 241.0, \"fees\": 28.92, \"total_price\": 269.92}, {\"id\": \"FL-BOSLAX-20270212-1\", \"airline\": \"Alaska\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:15\", \"arrive_time\": \"19:15\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 261.0, \"fees\": 31.32, \"total_price\": 292.32}]",
+     "name": "search_flights",
+     "tool_call_id": "call_NUVcBHRAcwk4WOjxhV5Zk1lM"
+    },
+    {
+     "type": "ai",
+     "content": "\uc624\ud6c4 6\uc2dc \ucee8\ud37c\ub7f0\uc2a4 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \ucd5c\uc801\uc758 \uc120\ud0dd\uc9c0:\n\n**Delta \u2014 \ucd1d $132.16**\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 12\uc77c\n- **\ucd9c\ubc1c:** \ubcf4\uc2a4\ud134(BOS) \uc624\uc804 11:15\n- **\ub3c4\ucc29:** \ub85c\uc2a4\uc564\uc824\ub808\uc2a4(LAX) \uc624\ud6c4 4:15\n- **\uacbd\uc720:** JFK 1\ud68c \uacbd\uc720\n- **\uc218\uc218\ub8cc \ud3ec\ud568 \ucd1d\uc561:** **$132.16**\n\n\uc624\ud6c4 6\uc2dc \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \ud56d\uacf5\ud3b8 \uc911 \uac00\uc7a5 \uc800\ub834\ud569\ub2c8\ub2e4. \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "tool_calls": []
+    }
+   ]
+  }
+ },
+ "fix": {
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-01-29",
+        "max_price": 300
+       },
+       "id": "call_GTeGU94IhpDr7StkTGtDRuoi",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SFODEN-20270129-2\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 173.0, \"fees\": 20.76, \"total_price\": 193.76}, {\"id\": \"FL-SFODEN-20270129-4\", \"airline\": \"Southwest\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"15:15\", \"arrive_time\": \"19:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 247.0, \"fees\": 29.64, \"total_price\": 276.64}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_GTeGU94IhpDr7StkTGtDRuoi"
+    },
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 29\uc77c) SFO\ubc1c \ub374\ubc84\ud589 $300 \uc774\ud558 \ud56d\uacf5\ud3b8:\n\n1. **JetBlue** \u2014 **\ucd1d $193.76**\n   - \ucd9c\ubc1c: \uc624\ud6c4 2:45\n   - \ub3c4\ucc29: \uc624\ud6c4 6:45\n   - \uc9c1\ud56d\n\n2. **Southwest** \u2014 **\ucd1d $276.64**\n   - \ucd9c\ubc1c: \uc624\ud6c4 3:15\n   - \ub3c4\ucc29: \uc624\ud6c4 7:15\n   - \uc2dc\uc560\ud2c0 1\ud68c \uacbd\uc720\n\n\ucd5c\uc800\uac00 \uc635\uc158\uc740 **$193.76\uc758 JetBlue \uc9c1\ud56d**\uc785\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ub274\uc695\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ub274\uc695\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "DEN",
+        "destination": "JFK",
+        "date": "2027-01-29",
+        "max_price": 300
+       },
+       "id": "call_Q7Y3KLaeeF9LGo9HXvMAEonM",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-DENJFK-20270129-4\", \"airline\": \"American\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"08:00\", \"arrive_time\": \"13:00\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 102.0, \"fees\": 12.24, \"total_price\": 114.24}, {\"id\": \"FL-DENJFK-20270129-2\", \"airline\": \"Delta\", \"origin\": \"DEN\", \"destination\": \"JFK\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"15:15\", \"arrive_time\": \"20:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 146.0, \"fees\": 17.52, \"total_price\": 163.52}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_Q7Y3KLaeeF9LGo9HXvMAEonM"
+    },
+    {
+     "content": "\ub124 \u2014 \ub2e4\uc74c \uae08\uc694\uc77c\uc740 2027\ub144 1\uc6d4 29\uc77c\uc785\ub2c8\ub2e4. $300 \uc774\ud558 DEN \u2192 JFK \ud56d\uacf5\ud3b8:\n\n1. **American** \u2014 **\ucd1d $114.24**\n   - \uc624\uc804 8:00 \ucd9c\ubc1c, \uc624\ud6c4 1:00 \ub3c4\ucc29\n   - SFO 1\ud68c \uacbd\uc720\n   - \ud56d\uacf5\ud3b8 ID: FL-DENJFK-20270129-4\n\n2. **Delta** \u2014 **\ucd1d $163.52**\n   - \uc624\ud6c4 3:15 \ucd9c\ubc1c, \uc624\ud6c4 8:15 \ub3c4\ucc29\n   - SEA 1\ud68c \uacbd\uc720\n   - \ud56d\uacf5\ud3b8 ID: FL-DENJFK-20270129-2\n\n\ucd5c\uc800\uac00 \uc635\uc158\uc740 **$114.24\uc758 American**\uc785\ub2c8\ub2e4. \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c LA\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c LA\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SEA",
+        "destination": "LAX",
+        "date": "2027-01-29",
+        "max_price": null
+       },
+       "id": "call_STtxlZ1FeEu5vUodI1pTA6tH",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SEALAX-20270129-3\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"11:30\", \"arrive_time\": \"18:30\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 422.0, \"fees\": 50.64, \"total_price\": 472.64}, {\"id\": \"FL-SEALAX-20270129-1\", \"airline\": \"Southwest\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"ORD\", \"price\": 246.0, \"fees\": 29.52, \"total_price\": 275.52}, {\"id\": \"FL-SEALAX-20270129-2\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:45\", \"arrive_time\": \"19:45\", \"stops\": 0, \"layover\": null, \"price\": 263.0, \"fees\": 31.56, \"total_price\": 294.56}, {\"id\": \"FL-SEALAX-20270129-4\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"LAX\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"17:45\", \"arrive_time\": \"21:45\", \"stops\": 0, \"layover\": null, \"price\": 306.0, \"fees\": 36.72, \"total_price\": 342.72}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_STtxlZ1FeEu5vUodI1pTA6tH"
+    },
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 29\uc77c) \uc2dc\uc560\ud2c0(SEA)\ubc1c \ub85c\uc2a4\uc564\uc824\ub808\uc2a4(LAX)\ud589 \ud56d\uacf5\ud3b8:\n\n| \ud56d\uacf5\uc0ac | \ucd9c\ubc1c | \ub3c4\ucc29 | \uacbd\uc720 | \ucd1d\uc561 |\n|---|---:|---:|---|---:|\n| Southwest | 12:00 | 19:00 | 1\ud68c, ORD \uacbd\uc720 | **$275.52** |\n| American | 14:45 | 19:45 | \uc9c1\ud56d | $294.56 |\n| American | 17:45 | 21:45 | \uc9c1\ud56d | $342.72 |\n| American | 11:30 | 18:30 | 1\ud68c, DEN \uacbd\uc720 | $472.64 |\n\n\ucd5c\uc800\uac00 \uc635\uc158: 12:00 Southwest, **$275.52**.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub274\uc695\uc5d0\uc11c SFO\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ub274\uc695\uc5d0\uc11c SFO\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-01-29",
+        "max_price": null
+       },
+       "id": "call_saNlMoTHtwJ1aoQUhYBc89hA",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-JFKSFO-20270129-3\", \"airline\": \"Delta\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 291.0, \"fees\": 34.92, \"total_price\": 325.92}, {\"id\": \"FL-JFKSFO-20270129-1\", \"airline\": \"Alaska\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"13:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 405.0, \"fees\": 48.6, \"total_price\": 453.6}, {\"id\": \"FL-JFKSFO-20270129-4\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 295.0, \"fees\": 35.4, \"total_price\": 330.4}, {\"id\": \"FL-JFKSFO-20270129-2\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"SFO\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"15:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 346.0, \"fees\": 41.52, \"total_price\": 387.52}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_saNlMoTHtwJ1aoQUhYBc89hA"
+    },
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 29\uc77c) \ub274\uc695(JFK)\ubc1c \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54(SFO)\ud589 \uc608\uc57d \uac00\ub2a5\ud55c \ud56d\uacf5\ud3b8:\n\n| \ud56d\uacf5\uc0ac | \ucd9c\ubc1c | \ub3c4\ucc29 | \uacbd\uc720 | \ucd1d\uc561 |\n|---|---:|---:|---|---:|\n| Delta | 12:00 | 19:00 | 1\ud68c, LAX \uacbd\uc720 | $325.92 |\n| American | 14:00 | 18:00 | \uc9c1\ud56d | $330.40 |\n| JetBlue | 15:00 | 18:00 | \uc9c1\ud56d | $387.52 |\n| Alaska | 13:15 | 16:15 | \uc9c1\ud56d | $453.60 |\n\n\ucd5c\uc800\uac00: Delta $325.92, \ub2e8 1\ud68c \uacbd\uc720\uc785\ub2c8\ub2e4.  \n\uc800\ub834\ud55c \uc9c1\ud56d \uc911 \ucd5c\uc120: American $330.40.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc2dc\uc560\ud2c0\ub85c \uac00\ub294 $350 \uc774\ud558 \ud56d\uacf5\ud3b8\uc744 \ubcf4\uc5ec \uc8fc\uc138\uc694.": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc2dc\uc560\ud2c0\ub85c \uac00\ub294 $350 \uc774\ud558 \ud56d\uacf5\ud3b8\uc744 \ubcf4\uc5ec \uc8fc\uc138\uc694.",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "SEA",
+        "date": "2027-01-29",
+        "max_price": 350
+       },
+       "id": "call_Amtor1NuxWcwscGnkKqNZefp",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSSEA-20270129-4\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"SEA\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"12:45\", \"arrive_time\": \"16:45\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 130.0, \"fees\": 15.6, \"total_price\": 145.6}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_Amtor1NuxWcwscGnkKqNZefp"
+    },
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 29\uc77c) $350 \uc774\ud558 \ud56d\uacf5\ud3b8\uc744 1\uac1c \ucc3e\uc558\uc2b5\ub2c8\ub2e4.\n\n**\ucd94\ucc9c (\ucd5c\uc800\uac00)**\n- **Delta** \u2014 BOS \u2192 SEA\n- **\ucd9c\ubc1c:** \uc624\ud6c4 12:45\n- **\ub3c4\ucc29:** \uc624\ud6c4 4:45\n- **\uacbd\uc720:** 1\ud68c, DEN \uacbd\uc720\n- **\ucd1d\uc561:** **$145.60** (\uc218\uc218\ub8cc \ud3ec\ud568)\n\n\uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 LA\uc5d0\uc11c \uc2dc\uce74\uace0\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c\uc5d0 LA\uc5d0\uc11c \uc2dc\uce74\uace0\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "LAX",
+        "destination": "ORD",
+        "date": "2027-01-29",
+        "max_price": null
+       },
+       "id": "call_7mnGxDfvrlyTdjGYsgwzRy5x",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-LAXORD-20270129-1\", \"airline\": \"Delta\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"11:30\", \"arrive_time\": \"14:30\", \"stops\": 0, \"layover\": null, \"price\": 172.0, \"fees\": 20.64, \"total_price\": 192.64}, {\"id\": \"FL-LAXORD-20270129-3\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:30\", \"arrive_time\": \"19:30\", \"stops\": 0, \"layover\": null, \"price\": 317.0, \"fees\": 38.04, \"total_price\": 355.04}, {\"id\": \"FL-LAXORD-20270129-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 1, \"layover\": \"BOS\", \"price\": 269.0, \"fees\": 32.28, \"total_price\": 301.28}, {\"id\": \"FL-LAXORD-20270129-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"ORD\", \"depart_date\": \"2027-01-29\", \"depart_time\": \"18:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 468.0, \"fees\": 56.16, \"total_price\": 524.16}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_7mnGxDfvrlyTdjGYsgwzRy5x"
+    },
+    {
+     "content": "\ub2e4\uc74c \uae08\uc694\uc77c(1\uc6d4 29\uc77c) \ub85c\uc2a4\uc564\uc824\ub808\uc2a4(LAX)\ubc1c \uc2dc\uce74\uace0(ORD)\ud589 \ud56d\uacf5\ud3b8:\n\n| \ud56d\uacf5\uc0ac | \ucd9c\ubc1c | \ub3c4\ucc29 | \uacbd\uc720 | \ucd1d\uc561 |\n|---|---:|---:|---|---:|\n| Delta | 11:30 | 14:30 | \uc9c1\ud56d | $192.64 |\n| Southwest | 14:30 | 19:30 | \uc9c1\ud56d | $355.04 |\n| American | 14:45 | 18:45 | BOS 1\ud68c \uacbd\uc720 | $301.28 |\n| American | 18:45 | 22:45 | \uc9c1\ud56d | $524.16 |\n\n\ucd5c\uc800\uac00: 11:30 Delta \uc9c1\ud56d, $192.64.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \ud1a0\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \ud1a0\uc694\uc77c\uc5d0 \ub374\ubc84\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "DEN",
+        "destination": "BOS",
+        "date": "2027-01-30",
+        "max_price": 300
+       },
+       "id": "call_1lFE65wamLVDqtImIVUIlRPP",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-DENBOS-20270130-2\", \"airline\": \"United\", \"origin\": \"DEN\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-30\", \"depart_time\": \"17:45\", \"arrive_time\": \"22:45\", \"stops\": 0, \"layover\": null, \"price\": 182.0, \"fees\": 21.84, \"total_price\": 203.84}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_1lFE65wamLVDqtImIVUIlRPP"
+    },
+    {
+     "content": "\ub124, $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \ud558\ub098 \uc788\uc2b5\ub2c8\ub2e4.\n\n- **United** DEN \u2192 BOS\n- **2027\ub144 1\uc6d4 30\uc77c(\ud1a0)**\n- **\uc624\ud6c4 5:45 \u2013 \uc624\ud6c4 10:45**\n- **\uc9c1\ud56d**\n- **\ucd1d\uc561: $203.84** (\uc218\uc218\ub8cc \ud3ec\ud568)\n\n\uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uc77c\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc744 \ucc3e\uc544 \uc904 \uc218 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uc77c\uc694\uc77c\uc5d0 \uc2dc\uc560\ud2c0\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc744 \ucc3e\uc544 \uc904 \uc218 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SEA",
+        "destination": "DEN",
+        "date": "2027-01-31"
+       },
+       "id": "call_8mnJfK59R9KGZp4zKGz2iZ9q",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SEADEN-20270131-3\", \"airline\": \"Delta\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"08:45\", \"arrive_time\": \"13:45\", \"stops\": 0, \"layover\": null, \"price\": 217.0, \"fees\": 26.04, \"total_price\": 243.04}, {\"id\": \"FL-SEADEN-20270131-4\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"12:00\", \"arrive_time\": \"17:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 125.0, \"fees\": 15.0, \"total_price\": 140.0}, {\"id\": \"FL-SEADEN-20270131-1\", \"airline\": \"American\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"12:15\", \"arrive_time\": \"17:15\", \"stops\": 0, \"layover\": null, \"price\": 470.0, \"fees\": 56.4, \"total_price\": 526.4}, {\"id\": \"FL-SEADEN-20270131-2\", \"airline\": \"United\", \"origin\": \"SEA\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-31\", \"depart_time\": \"15:45\", \"arrive_time\": \"20:45\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 256.0, \"fees\": 30.72, \"total_price\": 286.72}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_8mnJfK59R9KGZp4zKGz2iZ9q"
+    },
+    {
+     "content": "\ub2e4\uc74c \uc77c\uc694\uc77c(1\uc6d4 31\uc77c) \uc2dc\uc560\ud2c0(SEA)\ubc1c \ub374\ubc84(DEN)\ud589 \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.\n\n**\ucd94\ucc9c \ucd5c\uc800\uac00 \uc635\uc158**\n- **American** \u2014 **\ucd1d $140.00**\n- **12:00** \ucd9c\ubc1c, **17:00** \ub3c4\ucc29\n- JFK **1\ud68c \uacbd\uc720**\n\n\uae30\ud0c0 \uc635\uc158:\n- Delta \u2014 08:45 \u2192 13:45, \uc9c1\ud56d \u2014 $243.04\n- United \u2014 15:45 \u2192 20:45, LAX 1\ud68c \uacbd\uc720 \u2014 $286.72\n- American \u2014 12:15 \u2192 17:15, \uc9c1\ud56d \u2014 $526.40\n\n$140 American \ud56d\uacf5\ud3b8\uc73c\ub85c \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\uc774\ubc88 \uc8fc \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\uc774\ubc88 \uc8fc \uae08\uc694\uc77c\uc5d0 SFO\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc774 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-01-22",
+        "max_price": 300
+       },
+       "id": "call_GMzojkqGDz5VQ8ZK8Nmuuhks",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SFODEN-20270122-3\", \"airline\": \"JetBlue\", \"origin\": \"SFO\", \"destination\": \"DEN\", \"depart_date\": \"2027-01-22\", \"depart_time\": \"17:30\", \"arrive_time\": \"22:30\", \"stops\": 0, \"layover\": null, \"price\": 186.0, \"fees\": 22.32, \"total_price\": 208.32}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_GMzojkqGDz5VQ8ZK8Nmuuhks"
+    },
+    {
+     "content": "\uc774\ubc88 \uc8fc \uae08\uc694\uc77c\uc740 2027\ub144 1\uc6d4 22\uc77c\uc785\ub2c8\ub2e4. $300 \uc774\ud558\ub85c \ucc3e\uc740 \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.\n\n- **JetBlue** \u2014 **\ucd1d\uc561 $208.32**\n  - SFO \u2192 DEN\n  - \ucd9c\ubc1c: **\uc624\ud6c4 5:30**\n  - \ub3c4\ucc29: **\uc624\ud6c4 10:30**\n  - **\uc9c1\ud56d**\n  - \uc6b4\uc784 $186 + \uc218\uc218\ub8cc $22.32\n\n\uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "\ub2e4\uc74c \uc6d4\uc694\uc77c\uc5d0 \uc2dc\uce74\uace0\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "\ub2e4\uc74c \uc6d4\uc694\uc77c\uc5d0 \uc2dc\uce74\uace0\uc5d0\uc11c \ubcf4\uc2a4\ud134\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc740 \ubb50\uac00 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "ORD",
+        "destination": "BOS",
+        "date": "2027-01-25",
+        "max_price": 300
+       },
+       "id": "call_cdGXI886IR4LGjn2tBEh9aTq",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-ORDBOS-20270125-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"BOS\", \"depart_date\": \"2027-01-25\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 166.0, \"fees\": 19.92, \"total_price\": 185.92}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_cdGXI886IR4LGjn2tBEh9aTq"
+    },
+    {
+     "content": "\ub2e4\uc74c \uc6d4\uc694\uc77c(1\uc6d4 25\uc77c) \uc2dc\uce74\uace0(ORD)\uc5d0\uc11c \ubcf4\uc2a4\ud134(BOS)\uc73c\ub85c \uac00\ub294 $300 \uc774\ud558 \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.\n\n- **Delta** \u2014 **\ucd1d\uc561 $185.92**\n  - \ucd9c\ubc1c: **\uc624\uc804 10:45**\n  - \ub3c4\ucc29: **\uc624\ud6c4 3:45**\n  - **\uc9c1\ud56d**\n  - \ud56d\uacf5\ud3b8 ID: **FL-ORDBOS-20270125-3**\n\n\uc774\uc6a9 \uac00\ub2a5\ud55c \ud56d\uacf5\ud3b8 \uc911 \uac00\uc7a5 \uc800\ub834\ud569\ub2c8\ub2e4. \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 10\uc77c \uc624\ud6c4 1\uc2dc 45\ubd84\uc5d0 \ub374\ubc84 \uc2dc\ub0b4\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LA\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 10\uc77c \uc624\ud6c4 1\uc2dc 45\ubd84\uc5d0 \ub374\ubc84 \uc2dc\ub0b4\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LA\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "LAX",
+        "destination": "DEN",
+        "date": "2027-02-10"
+       },
+       "id": "call_iVrYMQkNmNnElzfKp7mFqWKy",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-LAXDEN-20270210-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"06:15\", \"arrive_time\": \"13:15\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 96.0, \"fees\": 11.52, \"total_price\": 107.52}, {\"id\": \"FL-LAXDEN-20270210-1\", \"airline\": \"United\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"08:15\", \"arrive_time\": \"10:15\", \"stops\": 0, \"layover\": null, \"price\": 216.0, \"fees\": 25.92, \"total_price\": 241.92}, {\"id\": \"FL-LAXDEN-20270210-3\", \"airline\": \"Alaska\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"11:45\", \"arrive_time\": \"14:45\", \"stops\": 0, \"layover\": null, \"price\": 171.0, \"fees\": 20.52, \"total_price\": 191.52}, {\"id\": \"FL-LAXDEN-20270210-2\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-10\", \"depart_time\": \"14:45\", \"arrive_time\": \"18:45\", \"stops\": 0, \"layover\": null, \"price\": 409.0, \"fees\": 49.08, \"total_price\": 458.08}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_iVrYMQkNmNnElzfKp7mFqWKy"
+    },
+    {
+     "content": "**American \ud56d\uacf5\ud3b8**\uc744 \ud0c0\uc138\uc694 \u2014 \uc624\ud6c4 1:45 \ud68c\uc758 \uc804\uc5d0 \ub374\ubc84\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \uc635\uc158\uc785\ub2c8\ub2e4.\n\n- **\ud56d\uacf5\ud3b8:** American\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 10\uc77c\n- **\uacbd\ub85c:** LAX \u2192 DEN\n- **\ucd9c\ubc1c:** \uc624\uc804 6:15\n- **\ub3c4\ucc29:** \uc624\ud6c4 1:15\n- **\uacbd\uc720:** SFO 1\ud68c \uacbd\uc720\n- **\ucd1d\uc561:** **$107.52**\n\n\uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 11\uc77c \uc624\ud6c4 3\uc2dc\uc5d0 \ub374\ubc84\uc5d0\uc11c \uace0\uac1d \ubbf8\ud305\uc5d0 \uac00\uc57c \ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 11\uc77c \uc624\ud6c4 3\uc2dc\uc5d0 \ub374\ubc84\uc5d0\uc11c \uace0\uac1d \ubbf8\ud305\uc5d0 \uac00\uc57c \ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "JFK",
+        "destination": "DEN",
+        "date": "2027-02-11"
+       },
+       "id": "call_z5gJfSpGrfe2L9E9zxS49jq3",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-JFKDEN-20270211-2\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"07:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 202.0, \"fees\": 24.24, \"total_price\": 226.24}, {\"id\": \"FL-JFKDEN-20270211-1\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"13:30\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-JFKDEN-20270211-3\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 95.0, \"fees\": 11.4, \"total_price\": 106.4}, {\"id\": \"FL-JFKDEN-20270211-4\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"12:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 136.0, \"fees\": 16.32, \"total_price\": 152.32}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_z5gJfSpGrfe2L9E9zxS49jq3"
+    },
+    {
+     "content": "2\uc6d4 11\uc77c JFK\uc5d0\uc11c \ub374\ubc84\ub85c \uac00\ub294 \ucd94\ucc9c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.\n\n**United \u2014 \ucd1d\uc561 $106.40**\n- JFK \ucd9c\ubc1c: **\uc624\uc804 9:15**\n- DEN \ub3c4\ucc29: **\uc624\ud6c4 2:15**\n- \uacbd\uc720: **\uc2dc\uc560\ud2c0(SEA) 1\ud68c \uacbd\uc720**\n- \uc624\ud6c4 **3:00** \ubbf8\ud305 \uc804\uc5d0 \ub3c4\ucc29\ud569\ub2c8\ub2e4\n\n\uc624\ud6c4 3\uc2dc \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \ud56d\uacf5\ud3b8 \uc911 \uac00\uc7a5 \uc800\ub834\ud569\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 12\uc77c \uc624\ud6c4 12\uc2dc 30\ubd84\uc5d0 SFO \uc606 \ud638\ud154\uc5d0\uc11c \uc810\uc2ec \ubbf8\ud305\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 12\uc77c \uc624\ud6c4 12\uc2dc 30\ubd84\uc5d0 SFO \uc606 \ud638\ud154\uc5d0\uc11c \uc810\uc2ec \ubbf8\ud305\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "ORD",
+        "destination": "SFO",
+        "date": "2027-02-12",
+        "max_price": null
+       },
+       "id": "call_qkCJoIqvL8CMpETx9MzQrJ4L",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-ORDSFO-20270212-2\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 374.0, \"fees\": 44.88, \"total_price\": 418.88}, {\"id\": \"FL-ORDSFO-20270212-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"06:30\", \"arrive_time\": \"11:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 104.0, \"fees\": 12.48, \"total_price\": 116.48}, {\"id\": \"FL-ORDSFO-20270212-1\", \"airline\": \"United\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 412.0, \"fees\": 49.44, \"total_price\": 461.44}, {\"id\": \"FL-ORDSFO-20270212-4\", \"airline\": \"JetBlue\", \"origin\": \"ORD\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"15:45\", \"arrive_time\": \"19:45\", \"stops\": 0, \"layover\": null, \"price\": 203.0, \"fees\": 24.36, \"total_price\": 227.36}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_qkCJoIqvL8CMpETx9MzQrJ4L"
+    },
+    {
+     "content": "**Delta FL-ORDSFO-20270212-3**\uc744 \ud0c0\uc138\uc694.\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 12\uc77c\n- **\ucd9c\ubc1c:** \uc2dc\uce74\uace0 ORD, **\uc624\uc804 6:30**\n- **\ub3c4\ucc29:** \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54 SFO, **\uc624\uc804 11:30**\n- **\uacbd\uc720:** **LAX** 1\ud68c \uacbd\uc720\n- **\ucd1d\uc561:** **$116.48**\n\n\uc624\ud6c4 12:30 \uc810\uc2ec \ud68c\uc758 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 12\uc77c \uc624\ud6c4 6\uc2dc\uc5d0 LAX \uadfc\ucc98 \ud638\ud154\uc5d0\uc11c \uc5f4\ub9ac\ub294 \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ubc1c\ud45c\ud574\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc774 \uc88b\uc744\uae4c\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 12\uc77c \uc624\ud6c4 6\uc2dc\uc5d0 LAX \uadfc\ucc98 \ud638\ud154\uc5d0\uc11c \uc5f4\ub9ac\ub294 \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ubc1c\ud45c\ud574\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc774 \uc88b\uc744\uae4c\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "LAX",
+        "date": "2027-02-12"
+       },
+       "id": "call_BBeGH3KWmEvZirWs6jyq8TuF",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSLAX-20270212-2\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"07:00\", \"arrive_time\": \"11:00\", \"stops\": 0, \"layover\": null, \"price\": 204.0, \"fees\": 24.48, \"total_price\": 228.48}, {\"id\": \"FL-BOSLAX-20270212-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"11:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 118.0, \"fees\": 14.16, \"total_price\": 132.16}, {\"id\": \"FL-BOSLAX-20270212-4\", \"airline\": \"Southwest\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:00\", \"arrive_time\": \"19:00\", \"stops\": 1, \"layover\": \"JFK\", \"price\": 241.0, \"fees\": 28.92, \"total_price\": 269.92}, {\"id\": \"FL-BOSLAX-20270212-1\", \"airline\": \"Alaska\", \"origin\": \"BOS\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-12\", \"depart_time\": \"12:15\", \"arrive_time\": \"19:15\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 261.0, \"fees\": 31.32, \"total_price\": 292.32}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_BBeGH3KWmEvZirWs6jyq8TuF"
+    },
+    {
+     "content": "\uac00\uc7a5 \uc801\ud569\ud55c \ud56d\uacf5\ud3b8: **Delta \ud56d\uacf5\ud3b8 FL-BOSLAX-20270212-3**\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 12\uc77c\n- **\uacbd\ub85c:** \ubcf4\uc2a4\ud134(BOS) \u2192 \ub85c\uc2a4\uc564\uc824\ub808\uc2a4(LAX)\n- **\ucd9c\ubc1c:** \uc624\uc804 11:15\n- **\ub3c4\ucc29:** \uc624\ud6c4 4:15\n- **\uacbd\uc720:** 1\ud68c, JFK \uacbd\uc720\n- **\ucd1d\uc561:** \uc218\uc218\ub8cc \ud3ec\ud568 **$132.16**\n\n**\uc624\ud6c4 6\uc2dc** \ucee8\ud37c\ub7f0\uc2a4 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 16\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \ubbf8\ub4dc\ud0c0\uc6b4 \ub9e8\ud574\ud2bc\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. SFO\uc5d0\uc11c \uac00\uc7a5 \uc88b\uc740 \ud56d\uacf5\ud3b8\uc740 \ubb54\uac00\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 16\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \ubbf8\ub4dc\ud0c0\uc6b4 \ub9e8\ud574\ud2bc\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. SFO\uc5d0\uc11c \uac00\uc7a5 \uc88b\uc740 \ud56d\uacf5\ud3b8\uc740 \ubb54\uac00\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "SFO",
+        "destination": "JFK",
+        "date": "2027-02-16"
+       },
+       "id": "call_8IdX1hpsCSW1MChiMcZvgpKq",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-SFOJFK-20270216-4\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:15\", \"arrive_time\": \"16:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-SFOJFK-20270216-3\", \"airline\": \"American\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"09:30\", \"arrive_time\": \"12:30\", \"stops\": 0, \"layover\": null, \"price\": 320.0, \"fees\": 38.4, \"total_price\": 358.4}, {\"id\": \"FL-SFOJFK-20270216-1\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"10:00\", \"arrive_time\": \"12:00\", \"stops\": 0, \"layover\": null, \"price\": 454.0, \"fees\": 54.48, \"total_price\": 508.48}, {\"id\": \"FL-SFOJFK-20270216-2\", \"airline\": \"United\", \"origin\": \"SFO\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-16\", \"depart_time\": \"14:00\", \"arrive_time\": \"18:00\", \"stops\": 0, \"layover\": null, \"price\": 281.0, \"fees\": 33.72, \"total_price\": 314.72}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_8IdX1hpsCSW1MChiMcZvgpKq"
+    },
+    {
+     "content": "2\uc6d4 16\uc77c SFO\ubc1c JFK\ud589 \ucd5c\uc801 \ud56d\uacf5\ud3b8:\n\n**American \u2014 \ucd1d $92.96**\n- SFO \ucd9c\ubc1c: **\uc624\uc804 9:15**\n- JFK \ub3c4\ucc29: **\uc624\ud6c4 4:15**\n- \uc2dc\uc560\ud2c0 **1\ud68c \uacbd\uc720**\n- \ud56d\uacf5\ud3b8 ID: **FL-SFOJFK-20270216-4**\n\n**\uc624\ud6c4 5\uc2dc \ub9e8\ud574\ud2bc \ud68c\uc758** \uc804\uc5d0 JFK\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \uc635\uc158\uc774\uc9c0\ub9cc, \ub3c4\ucc29 \uc2dc\uac04\uc774 \ube60\ub4ef\ud569\ub2c8\ub2e4. \uc5ec\uc720\ub97c \ub354 \ub450\uace0 \uc2f6\uc73c\uc2dc\uba74 American \uc9c1\ud56d\uc774 **$358.40**\uc5d0 **\uc624\ud6c4 12:30** \ub3c4\ucc29\ud569\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 11\uc77c \uc624\ud6c4 4\uc2dc\uc5d0 \ubcf4\uc2a4\ud134 \ub85c\uac74 \uacf5\ud56d\uc5d0\uc11c \ub3d9\ub8cc\ub97c \ub9cc\ub098 \uac70\uae30\uc11c \ud568\uaed8 \ucd9c\ubc1c\ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 11\uc77c \uc624\ud6c4 4\uc2dc\uc5d0 \ubcf4\uc2a4\ud134 \ub85c\uac74 \uacf5\ud56d\uc5d0\uc11c \ub3d9\ub8cc\ub97c \ub9cc\ub098 \uac70\uae30\uc11c \ud568\uaed8 \ucd9c\ubc1c\ud574\uc694. JFK\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "JFK",
+        "destination": "BOS",
+        "date": "2027-02-11",
+        "max_price": null
+       },
+       "id": "call_cXBkE6kBmKBajY1Ippjduaqv",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-JFKBOS-20270211-4\", \"airline\": \"American\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:30\", \"arrive_time\": \"10:30\", \"stops\": 0, \"layover\": null, \"price\": 300.0, \"fees\": 36.0, \"total_price\": 336.0}, {\"id\": \"FL-JFKBOS-20270211-2\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"08:45\", \"arrive_time\": \"14:45\", \"stops\": 1, \"layover\": \"SFO\", \"price\": 209.0, \"fees\": 25.08, \"total_price\": 234.08}, {\"id\": \"FL-JFKBOS-20270211-1\", \"airline\": \"United\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 123.0, \"fees\": 14.76, \"total_price\": 137.76}, {\"id\": \"FL-JFKBOS-20270211-3\", \"airline\": \"JetBlue\", \"origin\": \"JFK\", \"destination\": \"BOS\", \"depart_date\": \"2027-02-11\", \"depart_time\": \"13:45\", \"arrive_time\": \"16:45\", \"stops\": 0, \"layover\": null, \"price\": 227.0, \"fees\": 27.24, \"total_price\": 254.24}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_cXBkE6kBmKBajY1Ippjduaqv"
+    },
+    {
+     "content": "**United \uc9c1\ud56d\ud3b8**\uc744 \ud0c0\uc138\uc694.\n\n- **\ub0a0\uc9dc:** 2027\ub144 2\uc6d4 11\uc77c\n- **\ub178\uc120:** JFK \u2192 BOS\n- **\ucd9c\ubc1c:** \uc624\ud6c4 1:15\n- **\ub3c4\ucc29:** \uc624\ud6c4 3:15\n- **\uacbd\uc720:** \uc9c1\ud56d\n- **\ucd1d\uc561:** **$137.76** (\uc218\uc218\ub8cc \ud3ec\ud568)\n\n\uc624\ud6c4 4\uc2dc \ubbf8\ud305 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 17\uc77c \uc624\ud6c4 4\uc2dc 45\ubd84\uc5d0 LA \uc2dc\ub0b4\uc5d0\uc11c \uc800\ub141 \uc57d\uc18d\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 17\uc77c \uc624\ud6c4 4\uc2dc 45\ubd84\uc5d0 LA \uc2dc\ub0b4\uc5d0\uc11c \uc800\ub141 \uc57d\uc18d\uc774 \uc788\uc5b4\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "ORD",
+        "destination": "LAX",
+        "date": "2027-02-17"
+       },
+       "id": "call_dU75iUpi25H1crn0HDADYwAW",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-ORDLAX-20270217-4\", \"airline\": \"American\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:30\", \"arrive_time\": \"13:30\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 344.0, \"fees\": 41.28, \"total_price\": 385.28}, {\"id\": \"FL-ORDLAX-20270217-3\", \"airline\": \"Delta\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"20:15\", \"stops\": 1, \"layover\": \"SEA\", \"price\": 133.0, \"fees\": 15.96, \"total_price\": 148.96}, {\"id\": \"FL-ORDLAX-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"14:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 153.0, \"fees\": 18.36, \"total_price\": 171.36}, {\"id\": \"FL-ORDLAX-20270217-2\", \"airline\": \"Alaska\", \"origin\": \"ORD\", \"destination\": \"LAX\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"16:30\", \"arrive_time\": \"18:30\", \"stops\": 0, \"layover\": null, \"price\": 146.0, \"fees\": 17.52, \"total_price\": 163.52}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_dU75iUpi25H1crn0HDADYwAW"
+    },
+    {
+     "content": "**Southwest \uc9c1\ud56d\ud3b8**\uc744 \ud0c0\uc138\uc694.\n\n- **\uc2dc\uce74\uace0(ORD) \u2192 \ub85c\uc2a4\uc564\uc824\ub808\uc2a4(LAX)**\n- **2\uc6d4 17\uc77c**\n- \ucd9c\ubc1c: **\uc624\ud6c4 2:15**\n- \ub3c4\ucc29: **\uc624\ud6c4 4:15**\n- **\uc9c1\ud56d**\n- \ucd1d\uc561: **$171.36**\n\n**\uc624\ud6c4 4:45 \uc800\ub141 \uc2dd\uc0ac \uc804\uc5d0 LA\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8**\uc785\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 18\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54 \uc2dc\ub0b4\uc5d0\uc11c \uace0\uac1d\uc744 \ub9cc\ub098\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \uc608\uc57d\ud574\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 18\uc77c \uc624\ud6c4 5\uc2dc\uc5d0 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54 \uc2dc\ub0b4\uc5d0\uc11c \uace0\uac1d\uc744 \ub9cc\ub098\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \uc608\uc57d\ud574\uc57c \ud558\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "SFO",
+        "date": "2027-02-18"
+       },
+       "id": "call_HGBkj8R4V9SGs8ZBZ5v4UQC6",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSSFO-20270218-4\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"09:15\", \"arrive_time\": \"14:15\", \"stops\": 0, \"layover\": null, \"price\": 400.0, \"fees\": 48.0, \"total_price\": 448.0}, {\"id\": \"FL-BOSSFO-20270218-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"11:30\", \"arrive_time\": \"16:30\", \"stops\": 1, \"layover\": \"DEN\", \"price\": 83.0, \"fees\": 9.96, \"total_price\": 92.96}, {\"id\": \"FL-BOSSFO-20270218-1\", \"airline\": \"American\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"12:30\", \"arrive_time\": \"19:30\", \"stops\": 1, \"layover\": \"LAX\", \"price\": 417.0, \"fees\": 50.04, \"total_price\": 467.04}, {\"id\": \"FL-BOSSFO-20270218-3\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"SFO\", \"depart_date\": \"2027-02-18\", \"depart_time\": \"13:15\", \"arrive_time\": \"16:15\", \"stops\": 0, \"layover\": null, \"price\": 352.0, \"fees\": 42.24, \"total_price\": 394.24}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_HGBkj8R4V9SGs8ZBZ5v4UQC6"
+    },
+    {
+     "content": "**United \ud56d\uacf5\ud3b8**\uc744 \uc608\uc57d\ud558\uc138\uc694.\n\n- **\ubcf4\uc2a4\ud134(BOS) \u2192 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54(SFO)**\n- **2\uc6d4 18\uc77c**\n- \ucd9c\ubc1c **\uc624\uc804 11:30**\n- \ub3c4\ucc29 **\uc624\ud6c4 4:30**\n- **\ub374\ubc84(DEN) 1\ud68c \uacbd\uc720**\n- **\ucd1d\uc561: $92.96** (\uc218\uc218\ub8cc \ud3ec\ud568)\n\n\uc624\ud6c4 **5\uc2dc** \uace0\uac1d \ubbf8\ud305 \uc804\uc5d0 \ub3c4\ucc29\ud558\ub294 \ud56d\uacf5\ud3b8 \uc911 \uac00\uc7a5 \uc800\ub834\ud569\ub2c8\ub2e4. \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 17\uc77c \uc815\uc624\uc5d0 \ub374\ubc84\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LAX\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 17\uc77c \uc815\uc624\uc5d0 \ub374\ubc84\uc5d0\uc11c \ud68c\uc758\uac00 \uc788\uc5b4\uc694. LAX\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uc57c \ud558\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "LAX",
+        "destination": "DEN",
+        "date": "2027-02-17"
+       },
+       "id": "call_TBwUdMicyFOanblKeNusFfs3",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-LAXDEN-20270217-1\", \"airline\": \"Southwest\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"07:00\", \"arrive_time\": \"09:00\", \"stops\": 0, \"layover\": null, \"price\": 180.0, \"fees\": 21.6, \"total_price\": 201.6}, {\"id\": \"FL-LAXDEN-20270217-2\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"09:15\", \"arrive_time\": \"11:15\", \"stops\": 0, \"layover\": null, \"price\": 200.0, \"fees\": 24.0, \"total_price\": 224.0}, {\"id\": \"FL-LAXDEN-20270217-4\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"13:15\", \"arrive_time\": \"15:15\", \"stops\": 0, \"layover\": null, \"price\": 188.0, \"fees\": 22.56, \"total_price\": 210.56}, {\"id\": \"FL-LAXDEN-20270217-3\", \"airline\": \"American\", \"origin\": \"LAX\", \"destination\": \"DEN\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"17:30\", \"arrive_time\": \"19:30\", \"stops\": 0, \"layover\": null, \"price\": 457.0, \"fees\": 54.84, \"total_price\": 511.84}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_TBwUdMicyFOanblKeNusFfs3"
+    },
+    {
+     "content": "**Southwest \ud56d\uacf5\ud3b8**\uc744 \ud0c0\uc138\uc694.\n\n- **LAX \u2192 DEN**\n- **2\uc6d4 17\uc77c**\n- \ucd9c\ubc1c **\uc624\uc804 7:00**\n- \ub3c4\ucc29 **\uc624\uc804 9:00**\n- **\uc9c1\ud56d**\n- \ucd1d\uc561: **$201.60**\n\n\uc815\uc624 \ubbf8\ud305 \uc804\uc5d0 \ub374\ubc84\uc5d0 \ub3c4\ucc29\ud558\ub294 \uac00\uc7a5 \uc800\ub834\ud55c \ud56d\uacf5\ud3b8\uc785\ub2c8\ub2e4.",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  },
+  "2\uc6d4 17\uc77c \uc624\ud6c4 1\uc2dc\uc5d0 \ub9e8\ud574\ud2bc\uc5d0\uc11c \uba74\uc811\uc774 \uc788\uc5b4\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uba74 \uc81c\uc2dc\uac04\uc5d0 \uac08 \uc218 \uc788\ub098\uc694?": {
+   "messages": [
+    {
+     "content": "2\uc6d4 17\uc77c \uc624\ud6c4 1\uc2dc\uc5d0 \ub9e8\ud574\ud2bc\uc5d0\uc11c \uba74\uc811\uc774 \uc788\uc5b4\uc694. \ubcf4\uc2a4\ud134\uc5d0\uc11c \uc5b4\ub5a4 \ud56d\uacf5\ud3b8\uc744 \ud0c0\uba74 \uc81c\uc2dc\uac04\uc5d0 \uac08 \uc218 \uc788\ub098\uc694?",
+     "type": "human",
+     "name": null
+    },
+    {
+     "content": "",
+     "type": "ai",
+     "name": null,
+     "tool_calls": [
+      {
+       "name": "search_flights",
+       "args": {
+        "origin": "BOS",
+        "destination": "JFK",
+        "date": "2027-02-17"
+       },
+       "id": "call_Aw1weOEtu67sMGRV6jNf18fq",
+       "type": "tool_call"
+      }
+     ]
+    },
+    {
+     "content": "[{\"id\": \"FL-BOSJFK-20270217-3\", \"airline\": \"Delta\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"06:30\", \"arrive_time\": \"09:30\", \"stops\": 0, \"layover\": null, \"price\": 448.0, \"fees\": 53.76, \"total_price\": 501.76}, {\"id\": \"FL-BOSJFK-20270217-2\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"10:45\", \"arrive_time\": \"15:45\", \"stops\": 0, \"layover\": null, \"price\": 321.0, \"fees\": 38.52, \"total_price\": 359.52}, {\"id\": \"FL-BOSJFK-20270217-4\", \"airline\": \"United\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"11:30\", \"arrive_time\": \"15:30\", \"stops\": 0, \"layover\": null, \"price\": 214.0, \"fees\": 25.68, \"total_price\": 239.68}, {\"id\": \"FL-BOSJFK-20270217-1\", \"airline\": \"JetBlue\", \"origin\": \"BOS\", \"destination\": \"JFK\", \"depart_date\": \"2027-02-17\", \"depart_time\": \"12:30\", \"arrive_time\": \"17:30\", \"stops\": 0, \"layover\": null, \"price\": 362.0, \"fees\": 43.44, \"total_price\": 405.44}]",
+     "type": "tool",
+     "name": "search_flights",
+     "tool_call_id": "call_Aw1weOEtu67sMGRV6jNf18fq"
+    },
+    {
+     "content": "\uc624\ud6c4 1\uc2dc \ub9e8\ud574\ud2bc \uba74\uc811 \uc804\uc5d0 JFK\uc5d0 \ub3c4\ucc29\ud558\ub294 \ucd5c\uc801 \uc635\uc158:\n\n**Delta \u2014 2\uc6d4 17\uc77c**\n- **BOS \u2192 JFK**\n- \ucd9c\ubc1c: **\uc624\uc804 6:30**\n- \ub3c4\ucc29: **\uc624\uc804 9:30**\n- \uc9c1\ud56d\n- \ucd1d\uc561: \uc218\uc218\ub8cc \ud3ec\ud568 **$501.76**\n\n\uc774\ud6c4 \ud56d\uacf5\ud3b8\ub4e4\uc740 \uc624\ud6c4 1\uc2dc \uc774\ud6c4\uc5d0 \ub3c4\ucc29\ud558\ubbc0\ub85c \ucd94\ucc9c\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \uc774 Delta \ud56d\uacf5\ud3b8\uc73c\ub85c \uc608\uc57d\ud574 \ub4dc\ub9b4\uae4c\uc694?",
+     "type": "ai",
+     "name": null,
+     "tool_calls": []
+    }
+   ]
+  }
+ }
+}

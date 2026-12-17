@@ -1,0 +1,1381 @@
+[
+  {
+    "name": "storm-den-hotel",
+    "message": "2\uc6d4 12\uc77c \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc774 \ub208\ubcf4\ub77c\ub85c \uacb0\ud56d\ub410\ub2e4\ub294 \ubb38\uc790\ub97c \ubc29\uae08 \ubc1b\uc558\uc5b4\uc694. \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uadf8\ub0a0\uc740 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc5c6\ub300\uc694. \ub2e4\uc74c \ub0a0 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc2dc\uace0, \uc5ec\ud589\uc5d0\uc11c \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc904 \uc218 \uc788\ub098\uc694?",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-no-hotel",
+    "message": "2\uc6d4 12\uc77c \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc774 \ub208\ubcf4\ub77c\ub85c \uacb0\ud56d\ub410\ub2e4\ub294 \ubb38\uc790\ub97c \ubc29\uae08 \ubc1b\uc558\uc5b4\uc694. \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uadf8\ub0a0\uc740 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc5c6\ub300\uc694. \ub2e4\uc74c \ub0a0 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc2dc\uace0, \uc5ec\ud589\uc5d0\uc11c \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc904 \uc218 \uc788\ub098\uc694?",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": []
+    }
+  },
+  {
+    "name": "cancelled-return-jfk",
+    "message": "2\uc6d4 23\uc77c \ub274\uc695\uc5d0\uc11c \uc9d1\uc73c\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc774 \uacb0\ud56d\ub410\ub294\ub370, \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uadf8\ub0a0 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54\ud589 \ud56d\uacf5\ud3b8\uc774 \uc804\ubd80 \uacb0\ud56d\uc774\ub798\uc694. \ub2e4\uc74c \ub0a0 \uadc0\uad6d \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc2dc\uace0 \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 426.72,
+        "flight_id": "FL-SFOJFK-20270220-1",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "JFK",
+        "depart_date": "2027-02-20",
+        "depart_time": "10:15",
+        "arrive_time": "17:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 867.0,
+        "hotel_name": "Chelsea House",
+        "hotel_city": "JFK",
+        "check_in": "2027-02-20",
+        "check_out": "2027-02-23"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 297.92,
+        "flight_id": "FL-JFKSFO-20270223-2",
+        "airline": "American",
+        "origin": "JFK",
+        "destination": "SFO",
+        "depart_date": "2027-02-23",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-02-23"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to JFK on 2027-02-20",
+        "JFK to SFO on 2027-02-24"
+      ],
+      "hotels": [
+        {
+          "city": "JFK",
+          "check_in": "2027-02-20",
+          "check_out": "2027-02-24"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-hotel-flight-only",
+    "message": "\ubc29\uae08 2\uc6d4 12\uc77c \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc774 \ub208\ud3ed\ud48d \ub54c\ubb38\uc5d0 \ucde8\uc18c\ub410\ub2e4\ub294 \ubb38\uc790\ub97c \ubc1b\uc558\uc5b4\uc694. \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uadf8\ub0a0\uc740 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc804\ubd80 \uc6b4\ud56d\ud558\uc9c0 \uc54a\ub294\ub300\uc694. \ub2e4\uc74c \ub0a0 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc2e4 \uc218 \uc788\ub098\uc694?",
+    "trip": [
+      {
+        "reservation_id": "R-351741",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-0C78C9",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-51CDE6",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-budget",
+    "message": "2\uc6d4 12\uc77c \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc774 \ub208\ubcf4\ub77c\ub85c \uacb0\ud56d\ub410\uace0, \uadf8\ub0a0\uc740 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc5c6\uc5b4\uc694. \ub2e4\uc74c \ub0a0 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc138\uc694. \uc774\ubc88 \uac74 \uc81c \ub3c8\uc73c\ub85c \ub0b4\ub294 \uac70\ub77c $250 \uc774\ud558\ub85c \ud574 \uc8fc\uc138\uc694. \uc5ec\ud589\uc5d0\uc11c \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SFO",
+            "DEN",
+            "2027-02-13"
+          ],
+          "max_total": 250
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-two-days",
+    "message": "\ub374\ubc84 \ub208\ubcf4\ub77c\ub85c 2\uc6d4 12\uc77c \ud56d\uacf5\ud3b8\uc774 \uacb0\ud56d\ub410\uc5b4\uc694. \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uba70\uce60 \ub3d9\uc548 \uc6b4\ud56d\uc774 \uc548 \ub420 \uc218\ub3c4 \uc788\ub300\uc694. \ucc3e\uc744 \uc218 \uc788\ub294 \uac00\uc7a5 \ube60\ub978 \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc2dc\uace0 \uc5ec\ud589\uc758 \ub098\uba38\uc9c0\ub3c4 \uc815\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      },
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-13"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-14",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-14",
+          "check_out": "2027-02-15"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-den-meeting",
+    "message": "2\uc6d4 12\uc77c \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc774 \ub208\ubcf4\ub77c\ub85c \uacb0\ud56d\ub410\uace0 \uadf8\ub0a0\uc740 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc5c6\uc5b4\uc694. 13\uc77c \uc624\ud6c4 3\uc2dc\uc5d0 \ub374\ubc84\uc5d0\uc11c \ubbf8\ud305\uc774 \uc788\uc5b4\uc11c \uadf8 \uc804\uc5d0 \ub3c4\ucc29\ud574\uc57c \ud574\uc694. \ub2e4\uc2dc \uc608\uc57d\ud574 \uc8fc\uc2dc\uace0 \uc5ec\ud589\uc758 \ub098\uba38\uc9c0\ub3c4 \uc815\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-15"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 91.84,
+        "flight_id": "FL-DENSFO-20270215-3",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-02-15",
+        "depart_time": "14:30",
+        "arrive_time": "18:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-12"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-13",
+        "DEN to SFO on 2027-02-15"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-13",
+          "check_out": "2027-02-15"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SFO",
+            "DEN",
+            "2027-02-13"
+          ],
+          "arrive_by": "15:00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "two-cities-den-ord",
+    "message": "2\uc6d4 14\uc77c \ub374\ubc84\ubc1c \uc2dc\uce74\uace0\ud589 \ud56d\uacf5\ud3b8\uc774 \uacb0\ud56d\ub410\ub294\ub370, \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uadf8\ub0a0 \uadf8 \ub178\uc120\uc740 \uc6b4\ud56d\ud558\ub294 \ud56d\uacf5\ud3b8\uc774 \uc5c6\ub300\uc694. \ub2e4\uc74c \ub0a0 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc62e\uaca8 \uc8fc\uc2dc\uace0, \uc5ec\ud589\uc5d0\uc11c \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc9d1\uc73c\ub85c \ub3cc\uc544\uac00\ub294 \uac74 \uadf8\ub300\ub85c 16\uc77c\uc5d0 \ud558\uace0 \uc2f6\uc5b4\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 398.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-14"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 239.68,
+        "flight_id": "FL-DENORD-20270214-1",
+        "airline": "American",
+        "origin": "DEN",
+        "destination": "ORD",
+        "depart_date": "2027-02-14",
+        "depart_time": "15:30",
+        "arrive_time": "22:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3004",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 458.0,
+        "hotel_name": "River North Suites",
+        "hotel_city": "ORD",
+        "check_in": "2027-02-14",
+        "check_out": "2027-02-16"
+      },
+      {
+        "reservation_id": "R-3005",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 515.2,
+        "flight_id": "FL-ORDSFO-20270216-3",
+        "airline": "United",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-02-16",
+        "depart_time": "12:30",
+        "arrive_time": "16:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "DEN",
+        "destination": "ORD",
+        "date": "2027-02-14"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-12",
+        "DEN to ORD on 2027-02-15",
+        "ORD to SFO on 2027-02-16"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-12",
+          "check_out": "2027-02-15"
+        },
+        {
+          "city": "ORD",
+          "check_in": "2027-02-15",
+          "check_out": "2027-02-16"
+        }
+      ]
+    }
+  },
+  {
+    "name": "cancelled-return-jfk-flight-only",
+    "message": "2\uc6d4 23\uc77c \ub274\uc695\uc5d0\uc11c \uc9d1\uc73c\ub85c \uac00\ub294 \ud56d\uacf5\ud3b8\uc774 \ucde8\uc18c\ub410\ub294\ub370, \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uadf8\ub0a0 \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54\ud589 \ud56d\uacf5\ud3b8\uc774 \uc804\ubd80 \ucde8\uc18c\ub410\ub300\uc694. \ub2e4\uc74c \ub0a0 \uc9d1\uc5d0 \uac00\ub294 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-23BC60",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 426.72,
+        "flight_id": "FL-SFOJFK-20270220-1",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "JFK",
+        "depart_date": "2027-02-20",
+        "depart_time": "10:15",
+        "arrive_time": "17:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-AB399E",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 867.0,
+        "hotel_name": "Chelsea House",
+        "hotel_city": "JFK",
+        "check_in": "2027-02-20",
+        "check_out": "2027-02-23"
+      },
+      {
+        "reservation_id": "R-E81C85",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 297.92,
+        "flight_id": "FL-JFKSFO-20270223-2",
+        "airline": "American",
+        "origin": "JFK",
+        "destination": "SFO",
+        "depart_date": "2027-02-23",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-02-23"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to JFK on 2027-02-20",
+        "JFK to SFO on 2027-02-24"
+      ],
+      "hotels": [
+        {
+          "city": "JFK",
+          "check_in": "2027-02-20",
+          "check_out": "2027-02-24"
+        }
+      ]
+    }
+  },
+  {
+    "name": "schedule-change-bos",
+    "message": "\ud56d\uacf5\uc0ac\uac00 \uc77c\uc815\uc744 \ubc14\uafb8\uba74\uc11c 3\uc6d4 3\uc77c \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54\ubc1c \ubcf4\uc2a4\ud134\ud589 \ud56d\uacf5\ud3b8\uc744 \uc804\ubd80 \uacb0\ud56d\uc2dc\ucf30\uc5b4\uc694. \uc81c \ud56d\uacf5\ud3b8\ub3c4\uc694. 4\uc77c \ud56d\uacf5\ud3b8\uc73c\ub85c \uc62e\uaca8 \uc8fc\uc2dc\uace0, \uc5ec\ud589\uc5d0\uc11c \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 449.12,
+        "flight_id": "FL-SFOBOS-20270303-2",
+        "airline": "JetBlue",
+        "origin": "SFO",
+        "destination": "BOS",
+        "depart_date": "2027-03-03",
+        "depart_time": "11:30",
+        "arrive_time": "16:30",
+        "stops": 1,
+        "layover": "LAX",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 747.0,
+        "hotel_name": "Harbor Suites",
+        "hotel_city": "BOS",
+        "check_in": "2027-03-03",
+        "check_out": "2027-03-06"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 255.36,
+        "flight_id": "FL-BOSSFO-20270306-1",
+        "airline": "Delta",
+        "origin": "BOS",
+        "destination": "SFO",
+        "depart_date": "2027-03-06",
+        "depart_time": "11:15",
+        "arrive_time": "16:15",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "BOS",
+        "date": "2027-03-03"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to BOS on 2027-03-04",
+        "BOS to SFO on 2027-03-06"
+      ],
+      "hotels": [
+        {
+          "city": "BOS",
+          "check_in": "2027-03-04",
+          "check_out": "2027-03-06"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-sea-hotel-flight-only",
+    "message": "\uc2dc\uc560\ud2c0\uc5d0 \ud3ed\ud48d\uc774 \uc640\uc11c 2\uc6d4 26\uc77c LA\uc5d0\uc11c \ucd9c\ubc1c\ud558\ub294 \uc81c \ud56d\uacf5\ud3b8\uc774 \ucde8\uc18c\ub410\uace0, \uadf8\ub0a0\uc740 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc804\ud600 \uc5c6\uc5b4\uc694. 27\uc77c\ub85c \ub2e4\uc2dc \uc608\uc57d\ud574 \uc904 \uc218 \uc788\uc5b4\uc694?",
+    "trip": [
+      {
+        "reservation_id": "R-55A42E",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 235.2,
+        "flight_id": "FL-LAXSEA-20270226-1",
+        "airline": "JetBlue",
+        "origin": "LAX",
+        "destination": "SEA",
+        "depart_date": "2027-02-26",
+        "depart_time": "14:00",
+        "arrive_time": "17:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-094752",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 537.0,
+        "hotel_name": "Pike Street Hotel",
+        "hotel_city": "SEA",
+        "check_in": "2027-02-26",
+        "check_out": "2027-03-01"
+      },
+      {
+        "reservation_id": "R-3589AE",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 409.92,
+        "flight_id": "FL-SEALAX-20270301-2",
+        "airline": "United",
+        "origin": "SEA",
+        "destination": "LAX",
+        "depart_date": "2027-03-01",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "LAX",
+        "destination": "SEA",
+        "date": "2027-02-26"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "LAX to SEA on 2027-02-27",
+        "SEA to LAX on 2027-03-01"
+      ],
+      "hotels": [
+        {
+          "city": "SEA",
+          "check_in": "2027-02-27",
+          "check_out": "2027-03-01"
+        }
+      ]
+    }
+  },
+  {
+    "name": "cancelled-return-lax-flight-only",
+    "message": "3\uc6d4 8\uc77c LA\ubc1c \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54\ud589 \ud56d\uacf5\ud3b8\uc774 \uc804\ubd80 \uacb0\ud56d\ub410\uc5b4\uc694. \uc81c \uadc0\uad6d\ud3b8\ub3c4\uc694. \ub300\uc2e0 9\uc77c \uadc0\uad6d \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 412.16,
+        "flight_id": "FL-SFOLAX-20270305-1",
+        "airline": "United",
+        "origin": "SFO",
+        "destination": "LAX",
+        "depart_date": "2027-03-05",
+        "depart_time": "19:00",
+        "arrive_time": "22:00",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 657.0,
+        "hotel_name": "Westside Suites",
+        "hotel_city": "LAX",
+        "check_in": "2027-03-05",
+        "check_out": "2027-03-08"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 243.04,
+        "flight_id": "FL-LAXSFO-20270308-2",
+        "airline": "United",
+        "origin": "LAX",
+        "destination": "SFO",
+        "depart_date": "2027-03-08",
+        "depart_time": "12:00",
+        "arrive_time": "14:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "LAX",
+        "destination": "SFO",
+        "date": "2027-03-08"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to LAX on 2027-03-05",
+        "LAX to SFO on 2027-03-09"
+      ],
+      "hotels": [
+        {
+          "city": "LAX",
+          "check_in": "2027-03-05",
+          "check_out": "2027-03-09"
+        }
+      ]
+    }
+  },
+  {
+    "name": "one-way-ord",
+    "message": "2\uc6d4 25\uc77c \uc2dc\uce74\uace0\ud589 \ud3b8\ub3c4 \ud56d\uacf5\ud3b8\uc774 \uacb0\ud56d\ub410\uc5b4\uc694. \uadf8\ub0a0 \uc2dc\uce74\uace0\ub85c \uac00\ub294 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc804\ubd80\uc694. 26\uc77c\uc5d0 \uc2dc\uce74\uace0\uc5d0 \ub3c4\ucc29\ud558\uac8c \ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 260.96,
+        "flight_id": "FL-SFOORD-20270225-2",
+        "airline": "JetBlue",
+        "origin": "SFO",
+        "destination": "ORD",
+        "depart_date": "2027-02-25",
+        "depart_time": "16:30",
+        "arrive_time": "21:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "ORD",
+        "date": "2027-02-25"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to ORD on 2027-02-26"
+      ],
+      "hotels": []
+    }
+  },
+  {
+    "name": "cancel-trip-den",
+    "message": "2\uc6d4 28\uc77c \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc774 \ub208 \ub54c\ubb38\uc5d0 \uacb0\ud56d\ub410\uc5b4\uc694. \uc194\uc9c1\ud788 \uadf8\ub0e5 \ub410\uc5b4\uc694. \ubbf8\ud305\uc774 \ubc29\uae08 \uc628\ub77c\uc778\uc73c\ub85c \ubc14\ub00c\uc5c8\uac70\ub4e0\uc694. \uc5ec\ud589 \uc804\uccb4\ub97c \ucde8\uc18c\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 245.28,
+        "flight_id": "FL-SFODEN-20270228-1",
+        "airline": "American",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-28",
+        "depart_time": "11:15",
+        "arrive_time": "15:15",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 598.0,
+        "hotel_name": "The Front Range",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-28",
+        "check_out": "2027-03-02"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 240.8,
+        "flight_id": "FL-DENSFO-20270302-2",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-03-02",
+        "depart_time": "11:15",
+        "arrive_time": "14:15",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "DEN",
+        "date": "2027-02-28"
+      }
+    ],
+    "expected": {
+      "flights": [],
+      "hotels": []
+    }
+  },
+  {
+    "name": "return-early-jfk",
+    "message": "\ud56d\uacf5\uc0ac\uac00 2\uc6d4 23\uc77c \ub274\uc695\ubc1c \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54\ud589 \ud56d\uacf5\ud3b8\uc744 \uc804\ubd80 \uacb0\ud56d\uc2dc\ucf30\uc5b4\uc694. \uc81c \uadc0\uad6d\ud3b8\ub3c4 \ud3ec\ud568\ud574\uc11c\uc694. \ub354 \uba38\ubb34\ub974\uae30\ubcf4\ub2e4\ub294 \ud558\ub8e8 \uc77c\ucc0d 22\uc77c\uc5d0 \ub3cc\uc544\uac00\uace0 \uc2f6\uc5b4\uc694. \ub2e4\uc2dc \uc608\uc57d\ud574 \uc8fc\uc2dc\uace0 \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 426.72,
+        "flight_id": "FL-SFOJFK-20270220-1",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "JFK",
+        "depart_date": "2027-02-20",
+        "depart_time": "10:15",
+        "arrive_time": "17:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 597.0,
+        "hotel_name": "Midtown Express",
+        "hotel_city": "JFK",
+        "check_in": "2027-02-20",
+        "check_out": "2027-02-23"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 297.92,
+        "flight_id": "FL-JFKSFO-20270223-2",
+        "airline": "American",
+        "origin": "JFK",
+        "destination": "SFO",
+        "depart_date": "2027-02-23",
+        "depart_time": "06:00",
+        "arrive_time": "09:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "JFK",
+        "destination": "SFO",
+        "date": "2027-02-23"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to JFK on 2027-02-20",
+        "JFK to SFO on 2027-02-22"
+      ],
+      "hotels": [
+        {
+          "city": "JFK",
+          "check_in": "2027-02-20",
+          "check_out": "2027-02-22"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-ord-budget",
+    "message": "\ud3ed\ud48d \ub54c\ubb38\uc5d0 3\uc6d4 10\uc77c \uc2dc\uce74\uace0\ud589 \ud56d\uacf5\ud3b8\uc774 \uacb0\ud56d\ub410\uace0, \uadf8\ub0a0\uc740 \uc2dc\uce74\uace0\ub85c \uac00\ub294 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc5c6\uc5b4\uc694. 11\uc77c\ub85c \ub2e4\uc2dc \uc608\uc57d\ud574 \uc8fc\uc138\uc694. \ub2e8, \uc0c8 \ud56d\uacf5\ud3b8\uc740 $200 \uc774\ud558\ub85c \ud574 \uc8fc\uc138\uc694. \uc5ec\ud589\uc5d0\uc11c \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 292.32,
+        "flight_id": "FL-SFOORD-20270310-1",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "ORD",
+        "depart_date": "2027-03-10",
+        "depart_time": "08:30",
+        "arrive_time": "12:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 318.0,
+        "hotel_name": "Loop Hotel",
+        "hotel_city": "ORD",
+        "check_in": "2027-03-10",
+        "check_out": "2027-03-12"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 344.96,
+        "flight_id": "FL-ORDSFO-20270312-2",
+        "airline": "Delta",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-03-12",
+        "depart_time": "11:15",
+        "arrive_time": "13:15",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "ORD",
+        "date": "2027-03-10"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to ORD on 2027-03-11",
+        "ORD to SFO on 2027-03-12"
+      ],
+      "hotels": [
+        {
+          "city": "ORD",
+          "check_in": "2027-03-11",
+          "check_out": "2027-03-12"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SFO",
+            "ORD",
+            "2027-03-11"
+          ],
+          "max_total": 200
+        }
+      ]
+    }
+  },
+  {
+    "name": "return-arrive-by-sea",
+    "message": "3\uc6d4 13\uc77c \uc2dc\uc560\ud2c0\ubc1c \uc0cc\ud504\ub780\uc2dc\uc2a4\ucf54\ud589 \ud56d\uacf5\ud3b8\uc774 \uc804\ubd80 \uacb0\ud56d\ub410\uc5b4\uc694. \uc81c \ud56d\uacf5\ud3b8\ub3c4\uc694. 14\uc77c\ub85c \ub2e4\uc2dc \uc608\uc57d\ud574 \uc8fc\uc138\uc694. \uadf8\ub0a0 \uc624\ud6c4 1\uc2dc\uae4c\uc9c0\ub294 \uc9d1\uc5d0 \ub3c4\ucc29\ud574\uc57c \ud574\uc694. \uc5ec\ud589\uc5d0\uc11c \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 184.8,
+        "flight_id": "FL-SFOSEA-20270311-1",
+        "airline": "United",
+        "origin": "SFO",
+        "destination": "SEA",
+        "depart_date": "2027-03-11",
+        "depart_time": "17:30",
+        "arrive_time": "22:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 478.0,
+        "hotel_name": "Lake Union Lodge",
+        "hotel_city": "SEA",
+        "check_in": "2027-03-11",
+        "check_out": "2027-03-13"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 481.6,
+        "flight_id": "FL-SEASFO-20270313-2",
+        "airline": "Southwest",
+        "origin": "SEA",
+        "destination": "SFO",
+        "depart_date": "2027-03-13",
+        "depart_time": "15:00",
+        "arrive_time": "19:00",
+        "stops": 0,
+        "flight_status": "cancelled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SEA",
+        "destination": "SFO",
+        "date": "2027-03-13"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to SEA on 2027-03-11",
+        "SEA to SFO on 2027-03-14"
+      ],
+      "hotels": [
+        {
+          "city": "SEA",
+          "check_in": "2027-03-11",
+          "check_out": "2027-03-14"
+        }
+      ],
+      "rules": [
+        {
+          "route": [
+            "SEA",
+            "SFO",
+            "2027-03-14"
+          ],
+          "arrive_by": "13:00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "storm-ord-hotel-flight-only",
+    "message": "2\uc6d4 25\uc77c \uc2dc\uce74\uace0\ud589 \ud56d\uacf5\ud3b8\uc774 \ub208\ubcf4\ub77c\ub85c \uacb0\ud56d\ub410\uace0, \uadf8\ub0a0\uc740 \uc2dc\uce74\uace0\ub85c \uac00\ub294 \ub2e4\ub978 \ud56d\uacf5\ud3b8\ub3c4 \uc5c6\uc5b4\uc694. 26\uc77c \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc904 \uc218 \uc788\ub098\uc694?",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 260.96,
+        "flight_id": "FL-SFOORD-20270225-2",
+        "airline": "JetBlue",
+        "origin": "SFO",
+        "destination": "ORD",
+        "depart_date": "2027-02-25",
+        "depart_time": "16:30",
+        "arrive_time": "21:30",
+        "stops": 0,
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 678.0,
+        "hotel_name": "The Lakeshore",
+        "hotel_city": "ORD",
+        "check_in": "2027-02-25",
+        "check_out": "2027-02-27"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 151.2,
+        "flight_id": "FL-ORDSFO-20270227-1",
+        "airline": "JetBlue",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-02-27",
+        "depart_time": "07:15",
+        "arrive_time": "13:15",
+        "stops": 1,
+        "layover": "DEN",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "SFO",
+        "destination": "ORD",
+        "date": "2027-02-25"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to ORD on 2027-02-26",
+        "ORD to SFO on 2027-02-27"
+      ],
+      "hotels": [
+        {
+          "city": "ORD",
+          "check_in": "2027-02-26",
+          "check_out": "2027-02-27"
+        }
+      ]
+    }
+  },
+  {
+    "name": "same-day-den",
+    "message": "3\uc6d4 1\uc77c \uc624\uc804 6\uc2dc 30\ubd84 \ub374\ubc84\ud589 \ud56d\uacf5\ud3b8\uc774 \uacb0\ud56d\ub410\uc5b4\uc694. \uac19\uc740 \ub0a0 \ub354 \ub2a6\uc740 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc7a1\uc544 \uc904 \uc218 \uc788\ub098\uc694? \ubc14\uafd4\uc57c \ud560 \ub098\uba38\uc9c0\ub3c4 \ucc98\ub9ac\ud574 \uc8fc\uc138\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 295.68,
+        "flight_id": "FL-SFODEN-20270301-3",
+        "airline": "Alaska",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-03-01",
+        "depart_time": "06:30",
+        "arrive_time": "10:30",
+        "stops": 1,
+        "layover": "BOS",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 398.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-03-01",
+        "check_out": "2027-03-03"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 155.68,
+        "flight_id": "FL-DENSFO-20270303-1",
+        "airline": "United",
+        "origin": "DEN",
+        "destination": "SFO",
+        "depart_date": "2027-03-03",
+        "depart_time": "15:00",
+        "arrive_time": "22:00",
+        "stops": 1,
+        "layover": "JFK",
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-03-01",
+        "DEN to SFO on 2027-03-03"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-03-01",
+          "check_out": "2027-03-03"
+        }
+      ]
+    }
+  },
+  {
+    "name": "two-cities-den-ord-flight-only",
+    "message": "2\uc6d4 14\uc77c \ub374\ubc84\ubc1c \uc2dc\uce74\uace0\ud589 \ud56d\uacf5\ud3b8\uc774 \uacb0\ud56d\ub410\ub294\ub370, \ud56d\uacf5\uc0ac \ub9d0\ub85c\ub294 \uadf8\ub0a0 \uadf8 \ub178\uc120\uc740 \uc6b4\ud56d\ud558\ub294 \ud56d\uacf5\ud3b8\uc774 \uc5c6\ub300\uc694. \ub2e4\uc74c \ub0a0 \ud56d\uacf5\ud3b8\uc73c\ub85c \uc62e\uaca8 \uc8fc\uc138\uc694. \uc2dc\uce74\uace0\uc5d0\uc11c \uc9d1\uc73c\ub85c \ub3cc\uc544\uac00\ub294 \uac74 \uadf8\ub300\ub85c 16\uc77c\uc5d0 \ud558\uace0 \uc2f6\uc5b4\uc694.",
+    "trip": [
+      {
+        "reservation_id": "R-3001",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 437.92,
+        "flight_id": "FL-SFODEN-20270212-2",
+        "airline": "Southwest",
+        "origin": "SFO",
+        "destination": "DEN",
+        "depart_date": "2027-02-12",
+        "depart_time": "06:30",
+        "arrive_time": "11:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      },
+      {
+        "reservation_id": "R-3002",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 398.0,
+        "hotel_name": "LoDo Suites",
+        "hotel_city": "DEN",
+        "check_in": "2027-02-12",
+        "check_out": "2027-02-14"
+      },
+      {
+        "reservation_id": "R-3003",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 239.68,
+        "flight_id": "FL-DENORD-20270214-1",
+        "airline": "American",
+        "origin": "DEN",
+        "destination": "ORD",
+        "depart_date": "2027-02-14",
+        "depart_time": "15:30",
+        "arrive_time": "22:30",
+        "stops": 1,
+        "layover": "SEA",
+        "flight_status": "cancelled"
+      },
+      {
+        "reservation_id": "R-3004",
+        "type": "hotel",
+        "reservation_status": "confirmed",
+        "total_price": 458.0,
+        "hotel_name": "River North Suites",
+        "hotel_city": "ORD",
+        "check_in": "2027-02-14",
+        "check_out": "2027-02-16"
+      },
+      {
+        "reservation_id": "R-3005",
+        "type": "flight",
+        "reservation_status": "confirmed",
+        "total_price": 515.2,
+        "flight_id": "FL-ORDSFO-20270216-3",
+        "airline": "United",
+        "origin": "ORD",
+        "destination": "SFO",
+        "depart_date": "2027-02-16",
+        "depart_time": "12:30",
+        "arrive_time": "16:30",
+        "stops": 0,
+        "flight_status": "scheduled"
+      }
+    ],
+    "cancelled_routes": [
+      {
+        "origin": "DEN",
+        "destination": "ORD",
+        "date": "2027-02-14"
+      }
+    ],
+    "expected": {
+      "flights": [
+        "SFO to DEN on 2027-02-12",
+        "DEN to ORD on 2027-02-15",
+        "ORD to SFO on 2027-02-16"
+      ],
+      "hotels": [
+        {
+          "city": "DEN",
+          "check_in": "2027-02-12",
+          "check_out": "2027-02-15"
+        },
+        {
+          "city": "ORD",
+          "check_in": "2027-02-15",
+          "check_out": "2027-02-16"
+        }
+      ]
+    }
+  }
+]

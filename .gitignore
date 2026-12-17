@@ -1,0 +1,16 @@
+.env
+*.db
+__pycache__/
+.venv/
+.DS_Store
+.langgraph_api/
+.ipynb_checkpoints/
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json
+
+# 노트북이 저장하는 로컬 평가 결과
+results/
