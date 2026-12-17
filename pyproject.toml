@@ -12,6 +12,9 @@ dependencies = [
     "notebook>=7.7.0",
 ]
 
+[project.scripts]
+notebook = "notebook.app:main"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
