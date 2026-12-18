@@ -57,7 +57,7 @@ Python 3.12 이상, [uv](https://docs.astral.sh/uv/), OpenAI API 키, LangSmith 
 | `traces/` | 녹화된 트레이스와, 이를 LangSmith에 업로드하는 스크립트 |
 | `rebookbench/` | 2.4의 RebookBench: 케이스 20개(`cases.json`)와, 케이스마다 DB 사본 샌드박스에서 에이전트를 실행하고 채점하는 `local_bench.py` |
 | `tests/` | `evals/live_trips.py`, `evals/budget.py`, `rebookbench/local_bench.py`의 pytest 테스트 |
-| `results/` | 3.2가 저장하는 채점 결과. 3.3이 읽습니다. 실행하면 생기며 git에 올리지 않습니다. |
+| `results/` | 노트북이 저장하는 결과. 0.3의 품질 기준표(`quality_criteria.yaml`)는 1.4가, 3.2의 채점 결과는 3.3이 읽습니다. 실행하면 생기며 git에 올리지 않습니다. |
 
 ## 강의 노트북
 
@@ -73,7 +73,7 @@ uv run jupyter notebook notebooks/
 | --- | --- | --- |
 | `0.1_setup` | 키를 확인하고 에이전트를 한 번 실행합니다 | 사용 |
 | `0.2_langchain_overview` | LangChain의 모델·도구·`create_agent`를 익히고, `agent.py`·`tools.py`를 옮겨 에이전트를 직접 생성합니다 | 선택 |
-| `0.3_read_traces` | 읽고 분류할 트레이스 20개를 업로드합니다 | 사용 |
+| `0.3_read_traces` | 트레이스 20개를 업로드해 읽고 분류한 뒤, 메모로 품질 기준표 초안을 생성해 검토·저장합니다 | 사용 |
 | `1.1_datasets` | 항공편 질문 데이터셋을 만듭니다 | 사용 |
 | `1.3_experiments` | 데이터셋으로 에이전트를 실행합니다 | 사용 |
 | `1.4_code_evaluators` | 날짜 검사를 추가하고, 프롬프트를 고치고, 비교합니다 | 사용 |
