@@ -71,7 +71,8 @@ uv run jupyter notebook notebooks/
 
 | 노트북 | 하는 일 | LangSmith |
 | --- | --- | --- |
-| `0.2_setup` | 키를 확인하고 에이전트를 한 번 실행합니다 | 사용 |
+| `0.1_setup` | 키를 확인하고 에이전트를 한 번 실행합니다 | 사용 |
+| `0.2_langchain_overview` | LangChain의 모델·도구·`create_agent`를 익히고, `agent.py`·`tools.py`를 옮겨 에이전트를 직접 생성합니다 | 선택 |
 | `0.3_read_traces` | 읽고 분류할 트레이스 20개를 업로드합니다 | 사용 |
 | `1.1_datasets` | 항공편 질문 데이터셋을 만듭니다 | 사용 |
 | `1.3_experiments` | 데이터셋으로 에이전트를 실행합니다 | 사용 |
