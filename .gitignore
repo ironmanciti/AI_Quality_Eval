@@ -17,3 +17,6 @@ results/
 
 # 로컬 백업 폴더
 backup_*/
+
+# 강사용 로컬 Claude Code 지침 (수강생에게 배포하지 않음)
+CLAUDE.md
