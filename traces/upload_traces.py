@@ -165,7 +165,7 @@ def upload(input, project=None, from_hours=MAX_BACKDATE_HOURS, to_hours=0, seed=
     if seed is not None:
         random.seed(seed)
 
-    with open(input) as f:
+    with open(input, encoding="utf-8") as f:
         runs = json.load(f)
 
     print(f"Loaded {len(runs)} runs from {input}")

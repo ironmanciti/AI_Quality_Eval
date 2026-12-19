@@ -77,8 +77,9 @@ uv run jupyter notebook notebooks/
 | `1.1_datasets` | 항공편 질문 데이터셋을 만듭니다 | 사용 |
 | `1.3_experiments` | 데이터셋으로 에이전트를 실행합니다 | 사용 |
 | `1.4_code_evaluators` | 날짜 검사를 추가하고, 프롬프트를 고치고, 비교합니다 | 사용 |
-| `1.5_llm_as_judge` | 기록된 답변을 넓은 judge로 채점한 다음 좁은 judge로 채점합니다 | 사용 |
-| `1.6_decision_models` | 답만 받는 의사결정 judge를 만들어 시간 judge와 비교합니다(선택) | 사용 |
+| `1.5_groundedness` | 기록된 답변이 도구 결과에 근거하는지 값 대조 코드와 주장 단위 judge로 채점합니다 | 사용 |
+| `1.6_llm_as_judge` | 기록된 답변을 넓은 judge로 채점한 다음 좁은 judge로 채점합니다 | 사용 |
+| `1.7_decision_models` | 답만 받는 의사결정 judge를 만들어 시간 judge와 비교합니다(선택) | 사용 |
 | `2.1_pairwise` | `.env`의 에이전트 모델과 gpt-5.6-luna를 실제로 실행하고 쌍대 judge로 비교합니다 | 사용 |
 | `2.2_multimodal` | 에이전트가 결항 스크린샷을 어떻게 처리하는지 채점합니다 | 사용 |
 | `2.4_rebookbench` | 케이스마다 DB 사본 샌드박스를 만들어 RebookBench를 실행합니다 | 로컬 |
@@ -175,9 +176,9 @@ agent.invoke({"messages": [...]}, context=Context(user_id="user_042"))
 | `langgraph.json` | 에이전트를 `travel_assistant` 그래프로 노출합니다(LangGraph Studio용). |
 | `run.py` | 메시지 하나로 에이전트를 실행합니다. |
 | `evals/create_dataset.py` | 1.1의 항공편 질문 데이터셋을 명령줄에서 만듭니다. |
-| `evals/evaluators.py` | 검색한 날짜를 확인하는 코드 검사(1.4)와 1.5의 judge |
-| `evals/1.5_recorded_outputs.json` | 날짜 수정 전후로 이전 버전 에이전트가 데이터셋 예제마다 한 일. 1.5·1.6의 judge가 채점합니다. |
-| `evals/experiments.py` | 실험 결과가 LangSmith에 저장될 때까지 기다려 노트북이 다시 읽을 수 있게 합니다(1.6, 2.1). |
+| `evals/evaluators.py` | 검색한 날짜를 확인하는 코드 검사(1.4)와 1.6의 judge |
+| `evals/1.5_recorded_outputs.json` | 날짜 수정 전후로 이전 버전 에이전트가 데이터셋 예제마다 한 일. 1.5·1.6·1.7의 평가자가 채점합니다. |
+| `evals/experiments.py` | 실험 결과가 LangSmith에 저장될 때까지 기다려 노트북이 다시 읽을 수 있게 합니다(1.7, 2.1). |
 | `evals/live_trips.py` | 2.1에서 모델별로 에이전트를 실제로 실행하고, 새 여행자로 예약한 항공편·호텔과 답변을 돌려줍니다. |
 | `evals/2.1_pairwise_outputs.json` | 2.1의 여행 요청 목록 |
 | `evals/2.2_screenshot_outputs.json` | 2.2의 스크린샷마다 에이전트가 예약하고 답한 내용 |
@@ -228,7 +229,7 @@ uv run python -c "import sqlite3; [print(r) for r in sqlite3.connect('travel.db'
 | `TRAVEL_USER_ID` | `user_001` | 실행에서 여행자를 넘기지 않을 때 에이전트가 돕는 여행자 |
 | `TRAVEL_MODEL` | `openai:gpt-6.1-terra` | 에이전트가 쓰는 모델 |
 | `JUDGE_MODEL` | `openai:gpt-6.1-terra` | `evals/`와 노트북의 LLM judge가 쓰는 모델 |
-| `DECISION_MODEL` | `openai:gpt-6-luna` | 1.6 의사결정 judge가 쓰는 모델 |
+| `DECISION_MODEL` | `openai:gpt-6-luna` | 1.7 의사결정 judge가 쓰는 모델 |
 
 ## 테스트
 

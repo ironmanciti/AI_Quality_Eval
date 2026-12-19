@@ -14,3 +14,6 @@ credentials.json
 
 # 노트북이 저장하는 로컬 평가 결과
 results/
+
+# 로컬 백업 폴더
+backup_*/

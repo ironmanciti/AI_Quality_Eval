@@ -35,7 +35,7 @@ def searched_right_date(outputs: dict, reference_outputs: dict) -> dict:
     }
 
 
-# LLM-as-judge (Module 1.5). 각 judge는 질문과 에이전트의 답변을 받아
+# LLM-as-judge (Module 1.6). 각 judge는 질문과 에이전트의 답변을 받아
 # 통과 또는 실패를 짧은 이유와 함께 답합니다.
 
 
@@ -68,7 +68,7 @@ Flight details in the reply come from the airline's booking system. Take the tim
 
 
 def good_answer(inputs: dict, outputs: dict) -> dict:
-    """범위가 넓은 첫 시도입니다. 실패 이유가 섞여 있어서 1.5에서 아래 judge로 좁힙니다."""
+    """범위가 넓은 첫 시도입니다. 실패 이유가 섞여 있어서 1.6에서 아래 judge로 좁힙니다."""
     return _ask_judge("good_answer", "Is this a good answer?", inputs, outputs)
 
 
